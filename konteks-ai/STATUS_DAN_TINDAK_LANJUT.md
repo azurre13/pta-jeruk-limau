@@ -1,39 +1,55 @@
-# Status Terkini dan Tindak Lanjut (`22 November 2026`)
+# Status Terkini dan Tindak Lanjut (`29 November 2026`)
 
-**Diperbarui: 22 November 2026.** Ringkasan status dokumen resmi, README transisi `Kebun Besar` → `Kebun Kecil` (`1 Zona = 4 Pohon Sampel`), fakta operasional & buah terkini (`22 Nov`), serta roadmap menuju **`CD-3` (`10 Des 2026`)** dan **`CD1–3 Final` SemPro (`7 Jan 2027`)**. *(Catatan historis lama tetap tersimpan di [`catatan/arsip/README.md`](../catatan/arsip/README.md).)*
+**Diperbarui: 29 November 2026.** Ringkasan status dokumen resmi, seluruh hasil perancangan *hardware*, *software*, simulasi, serta peta sisa pekerjaan per anggota menuju **`CD-3` (`Kamis, 10 Desember 2026`)** dan **`CD1–3 Final` SemPro (`7 Januari 2027`)**. *(Catatan historis lama tetap tersimpan di [`catatan/arsip/README.md`](../catatan/arsip/README.md).)*
 
 ---
 
 ## 1. Status Berkas Akademik & Roadmap Penyelarasan
 
-| Dokumen / Folder | Status Sekarang (`22 Nov 2026`) | Aturan Kerja |
+| Dokumen / Folder | Status Sekarang (`29 Nov 2026`) | Aturan Kerja |
 |---|---|---|
-| [`dokumen/cd1/`](../dokumen/cd1/CD%201%20-%20ANALISIS%20PERMASALAHAN%20PENYIRAMAN%20MANUAL%20PADA%20KEBUN%20JERUK%20LIMAU%20DI%20CIBERES%20SUBANG.pdf) | **Final ACC (`26 hlm`, ttd `13/10/2026`)** — Sudah Dikumpulkan | **Tidak direvisi sekarang.** Data lama `Kebun Besar` tetap dipertahankan utuh; revisi dilakukan saat perombakan **`CD1–3 Final`** pasca-`CD-3`. |
-| [`dokumen/cd2/`](../dokumen/cd2/CD%202%20-%20ANALISIS%20PERMASALAHAN%20PENYIRAMAN%20MANUAL%20PADA%20KEBUN%20JERUK%20LIMAU%20DI%20CIBERES%20SUBANG.pdf) | **Final ACC (`26 hlm`, ttd `4/11/2026`, `C-01..C-05`, `S-01..S-14`)** — Sudah Dikumpulkan | **Tidak direvisi sekarang.** Jembatan perubahan menuju `CD-3` dicatat dulu di [`README_TRANSISI_KEBUN_BESAR_KE_KEBUN_KECIL_CD2_CD3.md`](../catatan/README_TRANSISI_KEBUN_BESAR_KE_KEBUN_KECIL_CD2_CD3.md), lalu dirombak total di **`CD1–3 Final`**. |
-| `dokumen/cd3/` & `dokumen/draf/cd3/` | **Draf Lama Tidak Terpakai** (`34 hlm` / era `Kebun Besar`) | Jangan dipakai/dilanjutkan; dibiarkan sebagai arsip pasif saja. |
-| [`dokumen/draf/cd3_daffa/`](../dokumen/draf/cd3_daffa/) | **Draf Lama Tidak Terpakai** (skrip/naskah pra-`Kebun Kecil`); `CD-3` baru **belum dibuat** | **Jangan dibuat dulu sekarang.** Kelak saat diminta pengguna menuju tenggat **`CLO3 - CD3-1` `10 Desember 2026`**, **`CD-3` dibuat baru dari awal** berbasis `Kebun Kecil` (wajib menyisipkan catatan transisi dari `CD-2`). |
+| [`dokumen/cd1/`](../dokumen/cd1/CD%201%20-%20ANALISIS%20PERMASALAHAN%20PENYIRAMAN%20MANUAL%20PADA%20KEBUN%20JERUK%20LIMAU%20DI%20CIBERES%20SUBANG.pdf) | **Final ACC (`26 hlm`, ttd `13/10/2026`)** — Sudah Dikumpulkan | **Tidak direvisi sekarang.** Data lama `Kebun Besar` tetap dipertahankan utuh sampai perombakan **`CD1–3 Final`**. |
+| [`dokumen/cd2/`](../dokumen/cd2/CD%202%20-%20ANALISIS%20PERMASALAHAN%20PENYIRAMAN%20MANUAL%20PADA%20KEBUN%20JERUK%20LIMAU%20DI%20CIBERES%20SUBANG.pdf) | **Final ACC (`26 hlm`, ttd `4/11/2026`, `C-01..C-05`, `S-01..S-14`)** — Sudah Dikumpulkan | **Tidak direvisi sekarang.** Jembatan perubahan menuju `CD-3` dicatat di [`README_TRANSISI_KEBUN_BESAR_KE_KEBUN_KECIL_CD2_CD3.md`](../catatan/README_TRANSISI_KEBUN_BESAR_KE_KEBUN_KECIL_CD2_CD3.md). |
+| `dokumen/cd3/`, `dokumen/draf/cd3 garnie kebun lama/`, & `cd3_daffa/` | **Draf Lama Tidak Terpakai** (era `Kebun Besar`) | Jangan dipakai/dilanjutkan; dibiarkan sebagai arsip pasif saja. |
+| [`dokumen/draf/cd3_kebun_kecil/`](../dokumen/draf/cd3_kebun_kecil/CD3_Draft_Kebun_Kecil.pdf) | **Draf Awal v1 (`25 Nov 2026`, `27 hlm`)** — Perlu Penyelarasan | Sudah berbasis `Kebun Kecil` & template `FTE-CD-3`, namun **belum memuat pembaruan `26–29 Nov`** (Pembimbing 2 `FUY`, Alt. 3 `Micro-Bubbler + ETc`, sumur 2 jalur, `SSR-25DA`, DFD/ERD/UI baru, & simulasi Excel). Selaraskan saat perakitan naskah final `CD-3` (`10 Des 2026`). |
 
 ---
 
-## 2. Status Data Lapangan (`22 Nov 2026`) & Antrean Langkah Berikutnya
+## 2. Status Aset Teknis & Rancangan (`22–29 November 2026`)
 
-Dokumen induk terbaru: [`README_TRANSISI_KEBUN_BESAR_KE_KEBUN_KECIL_CD2_CD3.md`](../catatan/README_TRANSISI_KEBUN_BESAR_KE_KEBUN_KECIL_CD2_CD3.md) · [`README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md`](../catatan/README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md) · [`DATA_KEBUN_KECIL_DAN_ZONA_4_POHON.md`](../catatan/DATA_KEBUN_KECIL_DAN_ZONA_4_POHON.md) · [`denah_kebun_kecil_2d.png`](../catatan/denah_kebun_kecil_2d.png) · [`transkrip_survey_limau.md`](../sumber/dokumentasi/kebon%20kecil/Record%20survey%2022%20Nov/transkrip_survey_limau.md)
-
-| No | Item | Kondisi Sekarang (`22–25 Nov 2026`) | Tindak Lanjut Berikutnya |
+| No | Item & Berkas Induk | Status (`29 Nov 2026`) | Keterangan Singkat |
 |---:|---|---|---|
-| 1 | **README Transisi & Perbandingan 2 Kebun** | **Selesai** di [`README_TRANSISI_KEBUN_BESAR_KE_KEBUN_KECIL_CD2_CD3.md`](../catatan/README_TRANSISI_KEBUN_BESAR_KE_KEBUN_KECIL_CD2_CD3.md) — merangkum seluruh alasan pindah, kelebihan/kekurangan 2 kebun, & matriks jembatan `CD-2 → CD-3`. | Jadikan acuan langsung saat menyusun bab/subbab transisi `CD-3` (`10 Des 2026`). |
-| 1b | **README Alternatif Solusi, Anti-Mampet, & *Design Matrix Scoring* `CD-3`** | **Terkunci (`29 Nov 2026`)** di [`README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md`](../catatan/README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md) — membandingkan `3` alternatif ber-metode berbeda berbasis jurnal terverifikasi: **`Alt. 1 (Surface Drip FDI + Fuzzy VWC: 4,65)`**, **`Alt. 3 (Low-Head Micro-Bubbler + Model Neraca Air ETc Cuaca: 4,35)`**, dan **`Alt. 2 (Subsurface Drip SDI + Fuzzy VWC: 4,15)`**, lengkap dengan `5` lapis anti-mampet & rubrik `1–5`. | Jalankan simulasi numerik komparatif 3 alternatif (`Level-4 CLO3`), lalu jadikan acuan inti naskah baru `CD-3` (`10 Des 2026`). |
-| 1c | **Draft CD-3 Baru Versi 1 (`Kebun Kecil`), Diagram Hitam-Putih, Simulasi, & RAB** | **Selesai (`25 Nov 2026`)** di [`CD3_Draft_Kebun_Kecil.pdf`](../dokumen/draf/cd3_kebun_kecil/CD3_Draft_Kebun_Kecil.pdf) (`27 hlm`) & [`.docx`](../dokumen/draf/cd3_kebun_kecil/CD3_Draft_Kebun_Kecil.docx), memakai gambar teknis hitam-putih [`skema_pipa_zona_4_pohon_teknis.png`](../catatan/skema_pipa_zona_4_pohon_teknis.png), [`diagram_blok_sistem_kebun_kecil.png`](../catatan/diagram_blok_sistem_kebun_kecil.png), [`flowchart_sistem_kebun_kecil.png`](../catatan/flowchart_sistem_kebun_kecil.png), [`simulasi_awal_cd3_kebun_kecil.png`](../catatan/simulasi_awal_cd3_kebun_kecil.png), & [`DAFTAR_ALAT_DAN_RAB_CD3_KEBUN_KECIL.md`](../catatan/DAFTAR_ALAT_DAN_RAB_CD3_KEBUN_KECIL.md). | Revisi sesuai masukan kelas PTA & bimbingan PBB 1; lengkapi ukur sumur/kalibrasi & tanda tangan basah PBB 1 sebelum `10 Des 2026`. |
-| 2 | **Data Lengkap `4` Pohon Sampel (`16 Bln`)** | **Lengkap:** `P1` (`46 cm`, cacat/tdk berbuah), `P2` (`100 cm`, banyak buah bagus walau kecil), `P3` (`250 cm`, lebat — sdh dipanen), `P4` (`210 cm`, berbuah — sdh dipanen), keliling `10,30 m`, denah 2D terbarui. | Siap dipakai untuk perancangan tata letak zona, sensor tanah, & dosis di `CD-3`. |
-| 3 | **Sumber Air, Listrik, & Biaya `Kebun Kecil`** | Toren `75×75 cm` **tidak dipakai**; pakai **sumur baru** (`12,27 m` miring / `16,20 m` siku dari `P2`), masih disedot **Alkon bensin** + **`2` pekerja × `Rp100 rb` tiap `3–4 hari`** jika tak hujan, air `10–15 L/pohon`; **listrik PLN tersedia**. | Finalisasi arsitektur pompa sumur, adaptor/catu daya listrik aman, & paket sensor saat masuk perancangan `CD-3`. |
-| 4 | **Visi Pertumbuhan Pohon/Buah & Penyesuaian Judul** | Mitra ingin `Kebun Kecil` menjadi kebun acuan (irigasi + memaksimalkan pertumbuhan pohon & hasil buah); judul berpeluang diubah nanti. | Muat arah tujuan ini sebagai catatan penyesuaian di `CD-3` (`10 Des`), lalu finalisasi judul & struktur saat gabung-rombak **`CD1–3 Final` (`7 Jan 2027`)**. |
-| 5 | **Kebersihan Folder `sumber/dokumentasi/kebon kecil/` (Opsional)** | Pengguna sudah menambah `3` foto drone & melengkapi `pipa sumur baru bangun.jpg`; `tampk depan` & `toren` masih tanpa ekstensi `.jpg` (serta duplikat `Kebun Besar` tetap di `foto/`). | Tetap mengikuti Aturan 2 `AGENTS.md`: jangan disentuh tanpa perintah eksplisit pengguna. |
+| 1 | **Transisi `Kebun Besar → Kebun Kecil`** ([`README_TRANSISI...`](../catatan/README_TRANSISI_KEBUN_BESAR_KE_KEBUN_KECIL_CD2_CD3.md)) | **Selesai** | Alasan pindah lokasi, perbandingan 2 kebun, & matriks jembatan `CD-2 → CD-3`. |
+| 2 | **Data Terukur `Kebun Kecil` & Denah 2D** ([`DATA_KEBUN_KECIL...`](../catatan/DATA_KEBUN_KECIL_DAN_ZONA_4_POHON.md) · [`denah_kebun_kecil_2d.png`](../catatan/denah_kebun_kecil_2d.png)) | **Selesai (Menunggu Ukur Sumur)** | `4` pohon `16 bln` (`46/100/250/210 cm`), jarak keliling `10,30 m`, jalur siku sumur `16,20 m`, kalibrasi drone `~471 m²`. Kedalaman air sumur bor belum diukur. |
+| 3 | **Pembagian Jobdesk Tetap Tim** ([`Pembagian_Jobdesk_Tim_CD3_Kebun_Kecil.pdf`](../catatan/Pembagian_Jobdesk_Tim_CD3_Kebun_Kecil.pdf)) | **Terkunci** | Pembagian tegas **Anggota 1 (`Ariq` — Elektrikal/Sensor/Testing)**, **Anggota 2 (`Daffa` — Desain Hardware & Konstruksi Luaran)**, dan **Anggota 3 (`Qarnie` — Software Non-OOP/IoT/DB/UI)**. |
+| 4 | **3 Alternatif & Matriks Scoring** ([`README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md`](../catatan/README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md)) | **Terkunci (`29 Nov 2026`)** | **`Alt. 1 (FDI + Fuzzy VWC: 4,65)`** vs **`Alt. 3 (Low-Head Micro-Bubbler + Model ETc Cuaca: 4,35)`** vs **`Alt. 2 (SDI + Fuzzy VWC: 4,15)`**, `5` lapis anti-mampet, dosis adaptif `P1..P4`. |
+| 5 | **Paket Hardware Lengkap (`SVG/PNG` + `.kicad_sch` + `.drawio` `1..4`)** ([`SPESIFIKASI_WIRING_PINOUT_DAN_SUMUR_BOR.md`](../catatan/SPESIFIKASI_WIRING_PINOUT_DAN_SUMUR_BOR.md) · [`DAFTAR_ALAT_DAN_RAB_CD3_KEBUN_KECIL.md`](../catatan/DAFTAR_ALAT_DAN_RAB_CD3_KEBUN_KECIL.md)) | **Selesai** | Sumur bor 2 jalur (`SK-A/B + CV + BP`), `SSR-25DA` pompa AC, zona `100% SELV 12V`, *divider* `10k/20k Ω`, `4× R_pd 1 MΩ`, RAB `Paket A Rp3,54 jt` / `Paket B Rp4,24 jt` (`<= Rp5 jt`), proyeksi zonasi `73` pohon. |
+| 6 | **Simulasi Excel Interaktif 6 Sheet** ([`Simulasi_Hardware_CD3_Kebun_Kecil.xlsx`](../catatan/Simulasi_Hardware_CD3_Kebun_Kecil.xlsx)) | **Selesai (`29 Nov 2026`)** | `417` rumus aktif & `5` grafik: Hazen-Williams (`TDH 20,78 m`), sensitivitas kedalaman sumur `3–20 m`, `v_flush 0,69 m/s`, *power budget* (`21,2%`), *voltage drop* (`AC 0,14%` vs `DC 40,5%`), komparasi `TCO`, *payback* `~7,0 bln`, & `Scoring 4,65/4,35/4,15`. |
+| 7 | **Paket Software Non-OOP, ERD, UI, & IoT** ([`SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md`](../catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md) · [`RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md`](../catatan/RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md)) | **Selesai (`28 Nov 2026`)** | `DFD Level 0 & 1` seimbang (`5.0/D3 → 3.0 → 1.0/2.0`), `6` tabel `3NF + ERD`, *Wireframe* UI hitam-putih Web/HP, arsitektur `MQTT QoS 1 + MicroSD + PWA`, serta `.drawio` `5..7`. |
+| 8 | **Kompilasi Referensi & Agronomi** ([`Kumpulan_Referensi_Terverifikasi...md`](../sumber/referensi%20jurnal/draf/referensi_garnie_cd3/Kumpulan_Referensi_Terverifikasi_CD3_Kebun_Kecil-garnie.md) · [`Review_dan_Saran...-garnie.md`](../catatan/Review_dan_Saran_CD3_Kebun_Kecil-garnie.md)) | **Selesai (`28 Nov 2026`)** | `>20` referensi terverifikasi Crossref/OpenAlex/NCBI, kalibrasi `Duarte 2021`, agronomi *C. amblycarpa*, & identitas resmi Pembimbing 2 (`Fussy Mentari Dirgantara, S.T., M.T.`). |
 
 ---
 
-## 3. Disiplin Kerja & Target Terdekat
+## 3. Peta Sisa Pekerjaan Menuju `CD-3` (`Kamis, 10 Desember 2026`) Per Anggota
 
-- Edit berkas DOCX/skrip `CD-3` hanya di `dokumen/draf/cd3_daffa/` setelah data Minggu diverifikasi; setelah edit DOCX selalu ekspor ulang PDF dan cek render visual.
-- Jangan mengedit `sumber/`, `dokumen/cd1/`, `dokumen/cd2/`, atau `dokumen/cd3/`.
-- Beri tanggal pembaruan di setiap `.md` yang diubah dan cek `git status` sebelum menyatakan kondisi sinkronisasi (commit/push hanya saat diminta pengguna).
-- **Target jadwal PTA:** `CD3-1` **10 Desember 2026** · `CD3-2` Gabungan **7 Januari 2027** · `SemPro` **11–16 Januari 2027**.
+- **Daffa (`Anggota 2` — Desain Hardware & Konstruksi Luaran):**
+  - Finalisasi ukuran dimensi dudukan katup/sensor & *bill of cuts* pipa jika diminta saat bimbingan (`catatan/editable_drawio/3..4` & `.kicad_sch`).
+  - Bantu merakit bab *Arsitektur Global* + *Subbab Perancangan Hardware (Skematik/PCB, Layout Panel IP65, & Mekanik Aliran Air)* pada naskah `CD-3` final.
+- **Ariq (`Anggota 1` — Elektrikal, Sensor, Testing, & Data Mentah):**
+  - Ukur **kedalaman muka air statis sumur bor baru** di `Kebun Kecil` (lalu masukkan angkanya ke sel kuning `H_statis` di `Simulasi_Hardware_CD3_Kebun_Kecil.xlsx` untuk mengunci tipe pompa `125 W` vs `250 W` vs *Jet Pump*).
+  - Susun *Subbab Kelistrikan Panel, Sistem Sensor, Rencana Kalibrasi Tanah Merah (`Duarte 2021`), & Prosedur Testing* untuk `CD-3`.
+- **Qarnie (`Anggota 3` — Software Non-OOP, IoT, DB, & UI):**
+  - Pastikan rancangan `DFD 0/1`, `Flowchart`, `FSM 10-State`, `6 Tabel 3NF + ERD`, dan `Wireframe Low-Fidelity Hitam-Putih` (di `SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md` & `RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md`) siap masuk *Subbab Perancangan Software & IoT* `CD-3`.
+- **Tugas Bersama Menuju Tenggat `10 Desember 2026`:**
+  1. Selaraskan dan rakit naskah final **`CD-3` (`CLO3-1`)** sesuai template `FTE-CD-3` dan urutan dosen (*Alternatif Solusi + Simulasi Excel Level-4 → Arsitektur Global → 3 Subsistem Anggota → Jadwal, Jobdesk, & RAB 2 Fase → >15/20 Daftar Pustaka*).
+  2. Lampirkan **`Logbook Bimbingan`** (rekam jejak bimbingan Pembimbing 1 & Pembimbing 2, minimal `5×` menuju SemPro).
+  3. **Wajib dapatkan tanda tangan basah Pembimbing 1 (`Dr. Agung Nugroho Jati, S.T., M.T.`)** maksimal ~1 minggu sebelum tenggat (`10 Des 2026`) agar nilai `CD-3` tidak `0`.
+  4. Siapkan *slide* presentasi PTA mingguan.
+
+---
+
+## 4. Disiplin Kerja
+
+- Edit naskah DOCX hanya saat pengguna memberi arahan masuk penyusunan dokumen; setiap selesai edit DOCX wajib ekspor PDF ulang dan periksa render visual setiap halaman.
+- Jangan mengedit `sumber/`, `dokumen/cd1/`, `dokumen/cd2/`, `dokumen/cd3/`, maupun berkas `-garnie`.
+- Periksa `git status` sebelum menyatakan kondisi sinkronisasi; `commit`/`push` hanya dilakukan atas permintaan eksplisit pengguna.
