@@ -1,12 +1,12 @@
-# Status Terkini dan Tindak Lanjut (`29 November 2026`)
+# Status Terkini dan Tindak Lanjut (`30 November 2026`)
 
-**Diperbarui: 29 November 2026.** Ringkasan status dokumen resmi, seluruh hasil perancangan *hardware*, *software*, simulasi, serta peta sisa pekerjaan per anggota menuju **`CD-3` (`Kamis, 10 Desember 2026`)** dan **`CD1–3 Final` SemPro (`7 Januari 2027`)**. *(Catatan historis lama tetap tersimpan di [`catatan/arsip/README.md`](../catatan/arsip/README.md).)*
+**Diperbarui: 30 November 2026.** Ringkasan status dokumen resmi, seluruh hasil perancangan *hardware*, *software*, simulasi, serta peta sisa pekerjaan per anggota menuju **`CD-3` (`Kamis, 10 Desember 2026`)** dan **`CD1–3 Final` SemPro (`7 Januari 2027`)**. *(Catatan historis lama tetap tersimpan di [`catatan/arsip/README.md`](../catatan/arsip/README.md).)*
 
 ---
 
 ## 1. Status Berkas Akademik & Roadmap Penyelarasan
 
-| Dokumen / Folder | Status Sekarang (`29 Nov 2026`) | Aturan Kerja |
+| Dokumen / Folder | Status Sekarang (`30 Nov 2026`) | Aturan Kerja |
 |---|---|---|
 | [`dokumen/cd1/`](../dokumen/cd1/CD%201%20-%20ANALISIS%20PERMASALAHAN%20PENYIRAMAN%20MANUAL%20PADA%20KEBUN%20JERUK%20LIMAU%20DI%20CIBERES%20SUBANG.pdf) | **Final ACC (`26 hlm`, ttd `13/10/2026`)** — Sudah Dikumpulkan | **Tidak direvisi sekarang.** Data lama `Kebun Besar` tetap dipertahankan utuh sampai perombakan **`CD1–3 Final`**. |
 | [`dokumen/cd2/`](../dokumen/cd2/CD%202%20-%20ANALISIS%20PERMASALAHAN%20PENYIRAMAN%20MANUAL%20PADA%20KEBUN%20JERUK%20LIMAU%20DI%20CIBERES%20SUBANG.pdf) | **Final ACC (`26 hlm`, ttd `4/11/2026`, `C-01..C-05`, `S-01..S-14`)** — Sudah Dikumpulkan | **Tidak direvisi sekarang.** Jembatan perubahan menuju `CD-3` dicatat di [`README_TRANSISI_KEBUN_BESAR_KE_KEBUN_KECIL_CD2_CD3.md`](../catatan/README_TRANSISI_KEBUN_BESAR_KE_KEBUN_KECIL_CD2_CD3.md). |
@@ -14,6 +14,8 @@
 | [`dokumen/draf/cd3_kebun_kecil/`](../dokumen/draf/cd3_kebun_kecil/CD3_Draft_Kebun_Kecil.pdf) | **Draf Awal v1 (`25 Nov 2026`, `27 hlm`)** — Perlu Penyelarasan | Sudah berbasis `Kebun Kecil` & template `FTE-CD-3`, namun **belum memuat pembaruan `26–29 Nov`** (Pembimbing 2 `FUY`, Alt. 3 `Micro-Bubbler + ETc`, sumur 2 jalur, `SSR-25DA`, DFD/ERD/UI baru, & simulasi Excel). Selaraskan saat perakitan naskah final `CD-3` (`10 Des 2026`). |
 | [`CD3-1_Kebun_Kecil_Final_Draft.pdf`](../dokumen/draf/cd3_kebun_kecil/CD3-1_Kebun_Kecil_Final_Draft.pdf) · ([DOCX](../dokumen/draf/cd3_kebun_kecil/CD3-1_Kebun_Kecil_Final_Draft.docx)) | **Draf Bagian Awal (`29 Nov 2026`, `23 hlm`) — Sampul s.d. Subbab `1.2` + Daftar Pustaka (`28` rujukan IEEE)** | Identik template `FTE-CD-3` & gaya bahasa mahasiswa `CD-2 Final ACC` (`12 pt` spasi `1,5`, tabel/rumus polos, tanpa garis subbab, footer utuh), selaras simulasi Excel `417` rumus & `ADS1115` wajib. Siap disambung ke **`1.3`** & **`1.4`**. |
 | [`CD3_Full_Kebun_Kecil.pdf`](../dokumen/draf/cd3_kebun_kecil/CD3_Full_Kebun_Kecil.pdf) · ([DOCX](../dokumen/draf/cd3_kebun_kecil/CD3_Full_Kebun_Kecil.docx)) | **Draf Lengkap `CD-3` (`30 Nov 2026`, `50 hlm`) — Sampul s.d. Subbab `1.4` + `33` Rujukan IEEE** | Dibangun bersih di atas arsip baru tanpa menimpa draf `23 hlm`; mengikuti Buku Panduan 2024, Template `FTE-CD-3`, & arahan dosen (*Global -> 3 Subsistem*, Non-OOP `DFD/Flowchart/FSM/Pseudocode Courier New/7 Tabel 3NF + ERD/Wireframe B&W`, jadwal 6 bln, jobdesk tetap, & RAB 2 fase `ADS1115` wajib). Menunggu pengesahan tanda tangan basah PBB 1 & logbook sebelum `10 Des 2026`. |
+| [`CD1_Revisi_Kebun_Kecil.pdf`](../dokumen/draf/revisi_cd1_cd2_kebun_kecil/CD1_Revisi_Kebun_Kecil.pdf) · ([DOCX](../dokumen/draf/revisi_cd1_cd2_kebun_kecil/CD1_Revisi_Kebun_Kecil.docx)) | **Draf Revisi `CD-1` (`30 Nov 2026`, `18 hlm`, Rev `03`) — Selaras `Kebun Kecil` + Arsip `Kebun Besar` + `27` Rujukan IEEE** | Disimpan di folder baru (`dokumen/draf/revisi_cd1_cd2_kebun_kecil/`) agar Final ACC tetap utuh; memuat data historis `Kebun Besar` (`160` pohon sensus, `4` pekerja `Rp400 rb`), `5` alasan pindah ke `Kebun Kecil` (`±471 m²`, `72–73` pohon, `Zona Uji 1` `46/100/250/210 cm`), analisis ekonomi ganda, `Tabel Kompleksitas`, solusi eksisting + `SWOT`, netral solusi. |
+| [`CD2_Revisi_Kebun_Kecil.pdf`](../dokumen/draf/revisi_cd1_cd2_kebun_kecil/CD2_Revisi_Kebun_Kecil.pdf) · ([DOCX](../dokumen/draf/revisi_cd1_cd2_kebun_kecil/CD2_Revisi_Kebun_Kecil.docx)) | **Draf Revisi `CD-2` (`30 Nov 2026`, `18 hlm`, Rev `01`) — Selaras `CD-3 Full` (`C-01..C-05`, `S-01..S-16`) + `28` Rujukan IEEE** | Disimpan di folder baru (`dokumen/draf/revisi_cd1_cd2_kebun_kecil/`) tanpa menimpa Final ACC; tetap *solution-agnostic*, memperbarui `C-01..C-03` (PLN hibrida, sumur bor 2 inci dua jalur, `Zona Uji 1` + `4` kontrol), `S-01..S-14`, `S-15 (KAL)`, `S-16 (IoT)`, protokol verifikasi, serta Lampiran Audio 1/2 dan Survei `15 & 22 Nov 2026`. |
 
 ---
 
