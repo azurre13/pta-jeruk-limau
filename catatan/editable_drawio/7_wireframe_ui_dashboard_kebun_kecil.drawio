@@ -41,7 +41,7 @@ Katup V4: [TUTUP]
 [ JALANKAN AUTO END-FLUSH VF ]
 
 Debit YF-B1: 1,75 L/mnt | Tekanan: 1,25 bar
-Status: Siklus Pagi Selesai (36,5 L)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="56" y="396" width="364" height="296" as="geometry"/></mxCell>
+Status: Siklus Pagi Selesai (39,5 L)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="56" y="396" width="364" height="296" as="geometry"/></mxCell>
         <mxCell id="c19" value="AREA GRAFIK TREN
 
 [ Placeholder Line Chart: % VWC &amp; Volume Air ]   |   [ Placeholder Bar Chart: Tinggi &amp; Buah P1–P4 ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontSize=10.5;align=center;verticalAlign=middle;dashed=1;" vertex="1" parent="1"><mxGeometry x="438" y="396" width="636" height="296" as="geometry"/></mxCell>
@@ -62,7 +62,7 @@ Ambang VWC [21%] | Jadwal [06:30 / 16:30] | Koef. a, b | [P_min..P_max]
         <mxCell id="c29" value="P3 (250 cm) — VWC 32% · 26C — Target 12–15 L" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="1174" y="464" width="362" height="54" as="geometry"/></mxCell>
         <mxCell id="c30" value="P4 (210 cm) — VWC 29% · 26C — Target 12–15 L" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="1174" y="530" width="362" height="54" as="geometry"/></mxCell>
         <mxCell id="c31" value="NOTIFIKASI &amp; ALARM TERKINI
-• 06:35 Siram Pagi Selesai (36,5 L)
+• 06:35 Siram Pagi Selesai (39,5 L)
 • Tekanan Normal: 1,25 bar" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontSize=10;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="1174" y="608" width="362" height="130" as="geometry"/></mxCell>
         <mxCell id="c32" value="[ BUKA MENU TUNING &amp; BILAS VF ]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e5e7eb;strokeColor=#111111;strokeWidth=1.6;fontColor=#111111;fontSize=11;align=center;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="1174" y="754" width="362" height="46" as="geometry"/></mxCell>
       </root>

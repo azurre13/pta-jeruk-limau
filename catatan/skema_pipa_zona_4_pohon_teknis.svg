@@ -209,7 +209,7 @@
 <text x="1380.0" y="511.43" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#111111" text-anchor="middle">Auto End-Flush</text>
 <text x="1380.0" y="524.4300000000001" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">Bilas Ujung Otomatis</text>
 <text x="1380.0" y="537.4300000000001" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">Q = 6 L/mnt (30–45 dtk)</text>
-<text x="1380.0" y="550.4300000000001" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">v &gt;= 0,6 m/s [Z-16]</text>
+<text x="1380.0" y="550.4300000000001" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">v &gt;= 0,6 m/s [8]</text>
 <text x="1380.0" y="563.4300000000001" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">ke saluran buang</text>
 <path d="M 1358 362 L 1416 362" fill="none" stroke="#111111" stroke-width="4.8" stroke-linejoin="miter" />
 <path d="M 1358 362 L 1416 362" fill="none" stroke="#FFFFFF" stroke-width="2.0" stroke-linejoin="miter" />

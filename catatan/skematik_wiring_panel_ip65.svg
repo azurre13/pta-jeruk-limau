@@ -157,19 +157,19 @@
 <text x="1030" y="415" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#444444" text-anchor="end">Trigger SSR-25DA (Pompa AC 220V)</text>
 <rect x="1038" y="457" width="10" height="18" fill="#111111" />
 <text x="1030" y="464" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="700" fill="#111111" text-anchor="end">GPIO 13 (IN1)</text>
-<text x="1030" y="477" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#444444" text-anchor="end">Relay Ch-2: Katup Pohon V1 (12V)</text>
+<text x="1030" y="477" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#444444" text-anchor="end">Relay Ch-1: Katup Pohon V1 (12V)</text>
 <rect x="1038" y="519" width="10" height="18" fill="#111111" />
 <text x="1030" y="526" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="700" fill="#111111" text-anchor="end">GPIO 14 (IN2)</text>
-<text x="1030" y="539" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#444444" text-anchor="end">Relay Ch-3: Katup Pohon V2 (12V)</text>
+<text x="1030" y="539" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#444444" text-anchor="end">Relay Ch-2: Katup Pohon V2 (12V)</text>
 <rect x="1038" y="581" width="10" height="18" fill="#111111" />
 <text x="1030" y="588" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="700" fill="#111111" text-anchor="end">GPIO 25 (IN3)</text>
-<text x="1030" y="601" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#444444" text-anchor="end">Relay Ch-4: Katup Pohon V3 (12V)</text>
+<text x="1030" y="601" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#444444" text-anchor="end">Relay Ch-3: Katup Pohon V3 (12V)</text>
 <rect x="1038" y="643" width="10" height="18" fill="#111111" />
 <text x="1030" y="650" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="700" fill="#111111" text-anchor="end">GPIO 32 (IN4)</text>
-<text x="1030" y="663" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#444444" text-anchor="end">Relay Ch-5: Katup Pohon V4 (12V)</text>
+<text x="1030" y="663" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#444444" text-anchor="end">Relay Ch-4: Katup Pohon V4 (12V)</text>
 <rect x="1038" y="705" width="10" height="18" fill="#111111" />
 <text x="1030" y="712" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="700" fill="#111111" text-anchor="end">GPIO 33 (IN5)</text>
-<text x="1030" y="725" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#444444" text-anchor="end">Relay Ch-6: Katup Bilas VF (12V)</text>
+<text x="1030" y="725" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#444444" text-anchor="end">Relay Ch-5: Katup Bilas VF (12V)</text>
 <line x1="634" y1="738" x2="1026" y2="738" stroke="#CCCCCC" stroke-width="1" />
 <text x="830.0" y="756" font-family="Arial, Helvetica, sans-serif" font-size="9.3" font-weight="700" fill="#111111" text-anchor="middle">SPI MicroSD: SCK=GPIO18 · MISO=GPIO19 · MOSI=GPIO23 · CS=GPIO5</text>
 <text x="830.0" y="774" font-family="Arial, Helvetica, sans-serif" font-size="8.8" font-weight="400" fill="#333333" text-anchor="middle">Aturan: ADC2 TIDAK dipakai (konflik Wi-Fi); seluruh sensor lengas lewat ADS1115.</text>

@@ -1,6 +1,6 @@
 # Daftar Alat, Bahan, & Rancangan Anggaran Biaya (RAB) `CD-3` (`Kebun Kecil` — `1 Zona = 4 Pohon Sampel`)
 
-**Tanggal Penyusunan:** 26 November 2026 *(Diperbarui: Cabang 2 Jalur Sumur Bor + Isolasi `SSR-25DA` & Proteksi Sinyal)*  
+**Tanggal Penyusunan:** 29 November 2026 *(Diperbarui: `ADS1115` Wajib di Paket A & Kalibrasi Hiperbolik `Duarte 2021`)*  
 **Status Dokumen:** Dokumen Kerja Hidup (*Living Working Note*) — **Basis Subbab `1.3` (Alat & Bahan) & Subbab `1.4` (RAB 2 Fase) pada `CD-3` (`tenggat 10 Des 2026`)**. Seluruh komponen diselaraskan 100% dengan arsitektur terbaru pada [skema_pipa_zona_4_pohon_teknis.png](skema_pipa_zona_4_pohon_teknis.png), [skematik_wiring_panel_ip65.png](skematik_wiring_panel_ip65.png), [layout_panel_ip65_dan_pcb.png](layout_panel_ip65_dan_pcb.png), dan [README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md](README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md).
 
 > [!NOTE]
@@ -23,7 +23,7 @@ Mengacu pada batasan `S-08` (`CAPEX purwarupa <= Rp5.000.000`), disediakan **2 k
 
 | Paket | Fokus Pilihan Komponen Kunci | Total Exact Blok 1–4 (+ Cadangan `5%`) | Posisi terhadap Pagu `S-08 (<= Rp5 jt)` |
 |---|---|---:|---|
-| **Paket A — Ekonomis Terukur** | `Cabang 2 Jalur Sumur Bor (SK-A/B + CV + BP)` + `Pompa AC 220V 125W` + `SSR-25DA` + `MCB/ELCB` + `4× Solenoid 12V DC` (`+1 VF`) + `Router/MiFi 4G` + `8× Penetes Adjustable (2/pohon)` | **`Rp2.836.050 – Rp4.244.100`** *(tanpa cadangan: `Rp2.701.000 – Rp4.042.000`)* | **Lolos aman** (`57%–85%` dari pagu) |
+| **Paket A — Ekonomis Terukur** | `Cabang 2 Jalur Sumur Bor (SK-A/B + CV + BP)` + `Pompa AC 220V 125W` + `SSR-25DA` + `MCB/ELCB` + `ADS1115 16-bit` + `4× Solenoid 12V DC` (`+1 VF`) + `Router/MiFi 4G` + `8× Penetes Adjustable (2/pohon)` | **`Rp2.872.800 – Rp4.301.850`** *(tanpa cadangan: `Rp2.736.000 – Rp4.097.000`; tengah `~Rp3,59 jt`)* | **Lolos aman** (`57%–86%` dari pagu) |
 | **Paket B — Tahan Mampet Unggul** | `Cabang 2 Jalur Sumur Bor` + `Pompa AC 220V Non-Cast Iron` + `SSR-25DA` + **`5× Motorized Ball Valve Full-Bore 12V`** *(anti-macet partikel)* + `ADS1115 16-bit` + `Router/MiFi 4G` + `8× Penetes Adjustable (2/pohon)` | **`Rp3.502.800 – Rp4.984.350`** *(tanpa cadangan: `Rp3.336.000 – Rp4.747.000`)* | **Masih di bawah pagu** (`70%–99,7%` dari pagu; disarankan pilih rentang tengah `~Rp4,1–4,3 jt`) |
 
 *(Catatan: Paket A cocok jika target belanja riil tim dijaga hemat di kisaran **`~Rp3,3–3,6 juta`**; Paket B memakai `5× Motorized Ball Valve Full-Bore` yang paling tahan partikel lumpur dengan selisih biaya katup `~Rp450–500 rb`.)*
@@ -57,14 +57,14 @@ Semua komponen mahal, sensor debit/tekanan, dan panel kontrol berkumpul di pingg
 | 2.2 | **`1×` *Flow Sensor* (`YF-B1` / `YF-S201` bodi kuningan `1/2"`, min. `1,0 L/mnt`)** | Menakar volume liter nyata per pohon (`1,5–2,0 L/mnt` bergantian) & mendeteksi *dry-run* (`Flow=0 > 10 dtk`) | `1` | unit | `75.000 – 120.000` | `75.000 – 120.000` |
 | 2.3 | **`1×` Sensor Tekanan Air Elektronik (`0–0,5 MPa / 0–5 bar`, drat `G1/4"`, output `0,5–4,5 V`)** + `Tee` kuningan `1/2" → 1/4"` *(Lapis 3 Anti-Mampet)* | Memantau tekanan hilir filter terhadap rentang normal `[P_min, P_max]` untuk pisahkan *dry-run* vs cabang mampet | `1` | unit | `135.000 – 195.000` | `135.000 – 195.000` |
 | 2.4 | **Mikrokontroler `ESP32 DevKit` (`38-pin`) + PCB `100×80 mm` + Komponen Pasif Proteksi** (*2× Pembagi Tegangan `10k/20k Ω` (`5V/4,5V→3,3V/3,0V`), `5× Diode 1N4007`, `4× R 1MΩ`, `R 4,7kΩ`, `2× R 220Ω`, `C 470µF/100nF`*) | Otak sistem + pengkondisi sinyal aman `<= 3,3 V` & redam lonjakan balik induktif katup | `1` | set | `80.000 – 120.000` | `80.000 – 120.000` |
-| 2.5 | **Modul `ADC 16-bit I2C ADS1115` (`4-Channel`)** *(Sangat disarankan di Paket B)* | Mengatasi keterbatasan/ketidaklinieran ADC internal ESP32 (`ADC2` bentrok jika Wi-Fi aktif) untuk `4` sensor lengas | `1` | bh | `0` *(opsional Paket A)*<br>`35.000 – 55.000` *(Paket B)* | `0 – 55.000` |
+| 2.5 | **Modul `ADC 16-bit I2C ADS1115` (`4-Channel`)** *(Wajib di Paket A & B)* | Mengatasi keterbatasan pin `ADC1` tersisa (`GPIO 32/33` dipakai `V4/VF`, `36` untuk tekanan) & ketidaklinieran ADC internal ESP32 saat `Wi-Fi` aktif | `1` | bh | `35.000 – 55.000` | `35.000 – 55.000` |
 | 2.6 | **Modul `RTC DS3231` (dengan baterai CR2032) + Modul `MicroSD Adapter` + `MicroSD 16 GB`** | Penjaga waktu akurat & *store-and-forward edge buffering* saat sinyal 4G kebun turun | `1` | set | `75.000 – 110.000` | `75.000 – 110.000` |
 | 2.7 | **`Router / MiFi 4G` (`Wi-Fi Lokal ↔ Seluler 4G`) + Antena/Charger** | Menghubungkan `ESP32` (via Wi-Fi lokal panel) ke broker MQTT & dashboard HP mitra (`monitoring, STOP, tuning`) | `1` | unit | `250.000 – 350.000` | `250.000 – 350.000` |
 | 2.8 | **Catu Daya & Proteksi PLN (`MCB 6A + ELCB 16A` jalur pompa AC + `Adaptor SELV 12V DC 5A` + `Buck 12V→5V` + Sekring + Sekat Isolator)** | Memproteksi jalur pompa AC (`MCB/ELCB`) & menurunkan listrik ke `SELV <= 48 V DC` (`S-07`) untuk katup, ESP32, & sensor | `1` | set | `195.000 – 285.000` | `195.000 – 285.000` |
 | 2.9 | **Driver Terpisah: `1× SSR-25DA Zero-Crossing` (+ Heatsink) untuk Pompa AC + `1× Modul Relay 6-Ch` Optocoupler untuk `5` Katup `12V`** | Memisahkan total saklar pompa AC `220V` (`SSR-25DA`, cegah ESP32 reset) dari switching `5` katup `12V SELV` (`V1–V4`, `VF`) | `1` | set | `90.000 – 135.000` | `90.000 – 135.000` |
 | 2.10 | **Boks Panel Outdoor `IP65` (`~300×200×150 mm`) + `Cable Gland` (`10` bh) + `1` Tombol Fisik (`S-13` / `Emergency STOP`) + `2` LED Indikator** | Melindungi seluruh elektronik dari hujan/panas (`S-07`) & menyediakan tombol siram manual sekaligus `STOP` darurat (`S-13`) | `1` | set | `165.000 – 245.000` | `165.000 – 245.000` |
 | 2.11 | **Tiang Dudukan Panel (`pipa galvanis/PVC cor ~1,5–1,8 m`) + Braket/Klem** | Mendirikan Boks ESP32 setinggi `~1,2 m` di pinggir `Zona Uji 1` | `1` | set | `55.000 – 85.000` | `55.000 – 85.000` |
-| | **Subtotal Blok 2** | | | | | **`1.215.000 – 1.850.000`** *(A max `1.795.000`)* |
+| | **Subtotal Blok 2** | | | | | **`1.250.000 – 1.850.000`** *(sama utk Paket A & B)* |
 
 ---
 
@@ -100,15 +100,15 @@ Seluruh angka di bawah adalah penjumlahan **exact** dari rincian Blok 1–4 pada
 | Kelompok Blok | Paket A (Ekonomis) | Paket B (Anti-Mampet Unggul) |
 |---|---:|---:|
 | Blok 1 — Sumur Bor `2` Jalur (`SK-A/B + CV + BP`) & Pipa `~16,2 m` | `Rp805.000 – Rp1.180.000` | `Rp955.000 – Rp1.330.000` |
-| Blok 2 — Pintu Zona 1 (Filter, Flow, Tekanan, ESP32+PCB, Router 4G, SSR+Relay, MCB/ELCB) | `Rp1.215.000 – Rp1.795.000` | `Rp1.250.000 – Rp1.850.000` |
+| Blok 2 — Pintu Zona 1 (Filter, Flow, Tekanan, ESP32+PCB, `ADS1115`, Router 4G, SSR+Relay, MCB/ELCB) | `Rp1.250.000 – Rp1.850.000` | `Rp1.250.000 – Rp1.850.000` |
 | Blok 3 — Zona Uji 1 (`4` Pohon: `4` Katup, `8` Penetes `2/Pohon`, `4` Sensor) | `Rp582.000 – Rp912.000` | `Rp942.000 – Rp1.312.000` |
 | Blok 4 — `Auto End-Flush (VF)` & Port Ekspansi Modular | `Rp99.000 – Rp155.000` | `Rp189.000 – Rp255.000` |
-| **Subtotal Komponen Blok 1–4** | **`Rp2.701.000 – Rp4.042.000`** | **`Rp3.336.000 – Rp4.747.000`** |
-| *Cadangan Teknis `5%` (fitting/kabel/ongkir tak terduga)* | `Rp135.050 – Rp202.100` | `Rp166.800 – Rp237.350` |
-| **TOTAL CAPEX ALAT PURWARUPA (`FASE 1`)** | **`Rp2.836.050 – Rp4.244.100`** | **`Rp3.502.800 – Rp4.984.350`** |
+| **Subtotal Komponen Blok 1–4** | **`Rp2.736.000 – Rp4.097.000`** | **`Rp3.336.000 – Rp4.747.000`** |
+| *Cadangan Teknis `5%` (fitting/kabel/ongkir tak terduga)* | `Rp136.800 – Rp204.850` | `Rp166.800 – Rp237.350` |
+| **TOTAL CAPEX ALAT PURWARUPA (`FASE 1`)** | **`Rp2.872.800 – Rp4.301.850`** | **`Rp3.502.800 – Rp4.984.350`** |
 | **Batas Pagu Spesifikasi `S-08` (`CD-2`)** | **`<= Rp5.000.000` (AMAN)** | **`<= Rp5.000.000` (AMAN)** |
 
-*(Catatan praktik pengadaan: jika seluruh komponen Paket A dibeli pada rentang harga tengah/menengah tanpa memilih opsi termahal di setiap baris, realisasi CAPEX purwarupa berada di kisaran **`~Rp3,54 juta`**; untuk Paket B di kisaran **`~Rp4,24 juta`**.)*
+*(Catatan praktik pengadaan: jika seluruh komponen Paket A dibeli pada rentang harga tengah tanpa memilih opsi termahal di setiap baris, realisasi CAPEX purwarupa berada di kisaran **`Rp3.587.325` / `~Rp3,59 juta`**; untuk Paket B di kisaran **`Rp4.243.575` / `~Rp4,24 juta`**.)*
 
 ---
 
@@ -121,7 +121,7 @@ Sesuai format **Template `FTE-CD-3` (`Subbab 1.4`)**, anggaran fase pengujian di
 | T1 | **Paket Data / Kuota Kartu Perdana IoT 4G (`3–4 bulan` uji)** | Pengujian kestabilan MQTT, *remote tuning* Bojongsoang ↔ Subang, & QoS jaringan (`S-13` / KPI Anggota 3) | `3–4` bln | `120.000 – 200.000` |
 | T2 | **Kompensasi Token Listrik PLN Mitra Selama Uji (`~3–4 bulan`)** | Beban daya sangat kecil (`ESP32 + 4G + pompa ~125 W hanya nyala ~15–20 mnt/siklus`), alokasi ganti listrik ke pemilik lahan | `1` paket | `50.000 – 100.000` |
 | T3 | **Gelas Ukur `1000 mL / 2000 mL` & Ember/Wadah Tera `15 L`** | Verifikasi akurasi *flow sensor* (`10–15 L ± 5%`, `S-01`) & uji keseragaman `2` penetes per pohon (`CU >= 85%`, `S-02`) | `1` set | `45.000 – 85.000` |
-| T4 | **Alat Kalibrasi Gravimetri Tanah Merah (`Timbangan Digital 0,1 g` + cawan aluminium/ziplock sampel)** | Membuat kurva kalibrasi lokal `VWC = m·ADC + c` (`Z-02`, `Z-11`) untuk tanah merah eks-empang `Kebun Kecil` | `1` set | `65.000 – 110.000` |
+| T4 | **Alat Kalibrasi Gravimetri Tanah Merah (`Timbangan Digital 0,1 g` + cawan aluminium/ziplock sampel)** | Membuat kurva kalibrasi non-linear lokal $y = 1/(a + b \cdot \overline{ADC})$ (`Duarte et al., 2021`; `Z-02`, `Z-11`) untuk tanah merah eks-empang `Kebun Kecil` | `1` set | `65.000 – 110.000` |
 | T5 | **Bahan Habis Pakai Uji & Pemasangan (`Seal tape`, *cable ties* tahan UV `2` pak, lem, silikon seal, timah solder)** | Kerapian proteksi luar ruang & antisipasi kebocoran sambungan saat uji lapangan | `1` paket | `60.000 – 100.000` |
 | T6 | **Peralatan Kerja Bengkel** (*Multimeter digital, solder, tang potong pipa PE/PVC, obeng set*) | *Pinjam Lab Teknik Komputer / milik pribadi tim (jika sudah ada = `Rp0`)* | `0–1` set | `0` *(pinjam)* / `~150.000` |
 | T7 | **Logistik & Transportasi Survei/Uji Tim (`Bandung ↔ Ciberes, Subang` — operasional mahasiswa)** | Pemasangan alat, pengambilan sampel tanah, & pengambilan data uji banding `4` pohon vs `4` kontrol | `3–4` trip | *(Dicatat terpisah di logbook perjalanan tim sesuai kesepakatan kelompok)* |
