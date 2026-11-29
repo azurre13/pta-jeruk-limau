@@ -144,17 +144,17 @@
 <text x="1147.0" y="313" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="700" fill="#000000" text-anchor="middle">UQ1</text>
 <text x="1182" y="313" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">created_at</text>
 <text x="1554" y="313" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">DATETIME (RTC DS3231)</text>
-<rect x="1120" y="420" width="442" height="270" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.35" />
+<rect x="1120" y="420" width="442" height="290" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.35" />
 <rect x="1120" y="420" width="442" height="26" rx="0" fill="#111111" stroke="#000000" stroke-width="1.35" />
 <text x="1341.0" y="437.5" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">irrigation_events (Riwayat Siram &amp; Bilas)</text>
-<line x1="1174" y1="446" x2="1174" y2="690" stroke="#D1D5DB" stroke-width="1.0" />
+<line x1="1174" y1="446" x2="1174" y2="710" stroke="#D1D5DB" stroke-width="1.0" />
 <text x="1147.0" y="461" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="700" fill="#000000" text-anchor="middle">PK</text>
 <text x="1182" y="461" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="700" text-decoration="underline" fill="#000000" text-anchor="start">event_id</text>
 <text x="1554" y="461" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">BIGINT AUTO_INCREMENT</text>
 <line x1="1120" y1="467" x2="1562" y2="467" stroke="#E5E7EB" stroke-width="0.9" />
-<text x="1147.0" y="481" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="700" fill="#000000" text-anchor="middle">FK,UQ1</text>
+<text x="1147.0" y="481" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="700" fill="#000000" text-anchor="middle">FK</text>
 <text x="1182" y="481" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="700" font-style="italic" fill="#000000" text-anchor="start">tree_id</text>
-<text x="1554" y="481" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">INT -&gt; trees.tree_id</text>
+<text x="1554" y="481" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">INT NULL -&gt; trees.tree_id</text>
 <line x1="1120" y1="487" x2="1562" y2="487" stroke="#E5E7EB" stroke-width="0.9" />
 <text x="1147.0" y="501" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="700" fill="#000000" text-anchor="middle">FK</text>
 <text x="1182" y="501" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="700" font-style="italic" fill="#000000" text-anchor="start">config_id</text>
@@ -164,30 +164,34 @@
 <text x="1182" y="521" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="700" font-style="italic" fill="#000000" text-anchor="start">triggered_by</text>
 <text x="1554" y="521" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">INT NULL -&gt; users.user_id</text>
 <line x1="1120" y1="527" x2="1562" y2="527" stroke="#E5E7EB" stroke-width="0.9" />
-<text x="1182" y="541" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">trigger_mode</text>
-<text x="1554" y="541" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">ENUM('AUTO_RTC','BTN_S13','MQTT_APP')</text>
+<text x="1147.0" y="541" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="700" fill="#000000" text-anchor="middle">UQ1</text>
+<text x="1182" y="541" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">event_type</text>
+<text x="1554" y="541" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">ENUM('IRRIGATION','END_FLUSH')</text>
 <line x1="1120" y1="547" x2="1562" y2="547" stroke="#E5E7EB" stroke-width="0.9" />
-<text x="1182" y="561" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">target_vol_l</text>
-<text x="1554" y="561" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">DECIMAL(5,2)</text>
+<text x="1182" y="561" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">trigger_mode</text>
+<text x="1554" y="561" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">ENUM('AUTO_RTC','BTN_S13','MQTT_APP')</text>
 <line x1="1120" y1="567" x2="1562" y2="567" stroke="#E5E7EB" stroke-width="0.9" />
-<text x="1182" y="581" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">delivered_vol_l</text>
+<text x="1182" y="581" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">target_vol_l</text>
 <text x="1554" y="581" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">DECIMAL(5,2)</text>
 <line x1="1120" y1="587" x2="1562" y2="587" stroke="#E5E7EB" stroke-width="0.9" />
-<text x="1182" y="601" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">pulse_count</text>
-<text x="1554" y="601" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">TINYINT</text>
+<text x="1182" y="601" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">delivered_vol_l</text>
+<text x="1554" y="601" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">DECIMAL(5,2)</text>
 <line x1="1120" y1="607" x2="1562" y2="607" stroke="#E5E7EB" stroke-width="0.9" />
-<text x="1182" y="621" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">duration_s</text>
-<text x="1554" y="621" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">INT</text>
+<text x="1182" y="621" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">pulse_count</text>
+<text x="1554" y="621" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">TINYINT</text>
 <line x1="1120" y1="627" x2="1562" y2="627" stroke="#E5E7EB" stroke-width="0.9" />
-<text x="1182" y="641" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">flush_executed</text>
-<text x="1554" y="641" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">BOOLEAN</text>
+<text x="1182" y="641" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">duration_s</text>
+<text x="1554" y="641" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">INT</text>
 <line x1="1120" y1="647" x2="1562" y2="647" stroke="#E5E7EB" stroke-width="0.9" />
-<text x="1147.0" y="661" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="700" fill="#000000" text-anchor="middle">UQ1</text>
-<text x="1182" y="661" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">started_at</text>
-<text x="1554" y="661" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">DATETIME (RTC DS3231)</text>
+<text x="1182" y="661" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">flush_executed</text>
+<text x="1554" y="661" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">BOOLEAN</text>
 <line x1="1120" y1="667" x2="1562" y2="667" stroke="#E5E7EB" stroke-width="0.9" />
-<text x="1182" y="681" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">ended_at</text>
-<text x="1554" y="681" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">DATETIME NULL</text>
+<text x="1147.0" y="681" font-family="Arial, Helvetica, sans-serif" font-size="8.4" font-weight="700" fill="#000000" text-anchor="middle">UQ1</text>
+<text x="1182" y="681" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">started_at</text>
+<text x="1554" y="681" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">DATETIME (RTC DS3231)</text>
+<line x1="1120" y1="687" x2="1562" y2="687" stroke="#E5E7EB" stroke-width="0.9" />
+<text x="1182" y="701" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#000000" text-anchor="start">ended_at</text>
+<text x="1554" y="701" font-family="Arial, Helvetica, sans-serif" font-size="8.6" font-weight="400" fill="#333333" text-anchor="end">DATETIME NULL</text>
 <rect x="575" y="386" width="450" height="310" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.35" />
 <rect x="575" y="386" width="450" height="26" rx="0" fill="#111111" stroke="#000000" stroke-width="1.35" />
 <text x="800.0" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">system_config (Parameter Global &amp; Jadwal)</text>
@@ -303,12 +307,12 @@
 <text x="1072.5" y="160.0" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="400" fill="#000000" text-anchor="middle">0..1 : 0..N memicu</text>
 <polyline points="1025,264 1072.5,264 1072.5,470 1120,470" fill="none" stroke="#000000" stroke-width="1.15" stroke-dasharray="5,3" />
 <line x1="1033.0" y1="271.0" x2="1033.0" y2="257.0" stroke="#000000" stroke-width="1.35" />
-<line x1="1038.0" y1="271.0" x2="1038.0" y2="257.0" stroke="#000000" stroke-width="1.35" />
+<circle cx="1042.0" cy="264.0" r="4.2" fill="#FFFFFF" stroke="#000000" stroke-width="1.25" />
 <line x1="1107.0" y1="470.0" x2="1120.0" y2="462.5" stroke="#000000" stroke-width="1.25" />
 <line x1="1107.0" y1="470.0" x2="1120.0" y2="477.5" stroke="#000000" stroke-width="1.25" />
 <circle cx="1101.5" cy="470.0" r="4.2" fill="#FFFFFF" stroke="#000000" stroke-width="1.25" />
-<rect x="1033.5" y="364.1" width="78.0" height="10.3" fill="#FFFFFF" stroke="none" />
-<text x="1072.5" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="400" fill="#000000" text-anchor="middle">1 : 0..N menerima</text>
+<rect x="1029.5" y="364.1" width="86.0" height="10.3" fill="#FFFFFF" stroke="none" />
+<text x="1072.5" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="400" fill="#000000" text-anchor="middle">0..1 : 0..N menerima</text>
 <polyline points="1025,552 1120,552" fill="none" stroke="#000000" stroke-width="1.15" stroke-dasharray="5,3" />
 <line x1="1033.0" y1="559.0" x2="1033.0" y2="545.0" stroke="#000000" stroke-width="1.35" />
 <line x1="1038.0" y1="559.0" x2="1038.0" y2="545.0" stroke="#000000" stroke-width="1.35" />

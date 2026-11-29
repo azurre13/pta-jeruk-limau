@@ -26,7 +26,7 @@
 <rect x="56" y="212" width="244" height="166" fill="#FFFFFF" stroke="#111111" stroke-width="1.5" />
 <rect x="56" y="212" width="244" height="28" fill="#E5E7EB" stroke="#111111" stroke-width="1.2" />
 <text x="178" y="230" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#111111" text-anchor="middle">P1 (46 cm · Kerdil)</text>
-<text x="178" y="260" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="600" fill="#111111" text-anchor="middle">VWC: [ 42,1 % ]  Suhu: 27,4 C</text>
+<text x="178" y="260" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="600" fill="#111111" text-anchor="middle">VWC: [ 24,5 % ]  Suhu: 27,4 C</text>
 <text x="178" y="284" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">Dosis Fuzzy: 3–4 L/siklus</text>
 <text x="178" y="306" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#111111" text-anchor="middle">Katup V1: [TUTUP]</text>
 <rect x="108" y="326" width="140" height="34" rx="2" fill="#F3F4F6" stroke="#111111" stroke-width="1.4" />
@@ -34,7 +34,7 @@
 <rect x="314" y="212" width="244" height="166" fill="#FFFFFF" stroke="#111111" stroke-width="1.5" />
 <rect x="314" y="212" width="244" height="28" fill="#E5E7EB" stroke="#111111" stroke-width="1.2" />
 <text x="436" y="230" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#111111" text-anchor="middle">P2 (100 cm · Buah Kecil)</text>
-<text x="436" y="260" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="600" fill="#111111" text-anchor="middle">VWC: [ 48,5 % ]  Suhu: 26,8 C</text>
+<text x="436" y="260" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="600" fill="#111111" text-anchor="middle">VWC: [ 26,8 % ]  Suhu: 26,8 C</text>
 <text x="436" y="284" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">Dosis Fuzzy: 8–10 L/siklus</text>
 <text x="436" y="306" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#111111" text-anchor="middle">Katup V2: [TUTUP]</text>
 <rect x="366" y="326" width="140" height="34" rx="2" fill="#F3F4F6" stroke="#111111" stroke-width="1.4" />
@@ -42,7 +42,7 @@
 <rect x="572" y="212" width="244" height="166" fill="#FFFFFF" stroke="#111111" stroke-width="1.5" />
 <rect x="572" y="212" width="244" height="28" fill="#E5E7EB" stroke="#111111" stroke-width="1.2" />
 <text x="694" y="230" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#111111" text-anchor="middle">P3 (250 cm · Lebat)</text>
-<text x="694" y="260" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="600" fill="#111111" text-anchor="middle">VWC: [ 58,0 % ]  Suhu: 26,2 C</text>
+<text x="694" y="260" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="600" fill="#111111" text-anchor="middle">VWC: [ 32,0 % ]  Suhu: 26,2 C</text>
 <text x="694" y="284" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">Dosis Fuzzy: 12–15 L/siklus</text>
 <text x="694" y="306" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#111111" text-anchor="middle">Katup V3: [TUTUP]</text>
 <rect x="624" y="326" width="140" height="34" rx="2" fill="#F3F4F6" stroke="#111111" stroke-width="1.4" />
@@ -50,7 +50,7 @@
 <rect x="830" y="212" width="244" height="166" fill="#FFFFFF" stroke="#111111" stroke-width="1.5" />
 <rect x="830" y="212" width="244" height="28" fill="#E5E7EB" stroke="#111111" stroke-width="1.2" />
 <text x="952" y="230" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#111111" text-anchor="middle">P4 (210 cm · Berbuah)</text>
-<text x="952" y="260" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="600" fill="#111111" text-anchor="middle">VWC: [ 51,2 % ]  Suhu: 26,5 C</text>
+<text x="952" y="260" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="600" fill="#111111" text-anchor="middle">VWC: [ 29,4 % ]  Suhu: 26,5 C</text>
 <text x="952" y="284" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">Dosis Fuzzy: 12–15 L/siklus</text>
 <text x="952" y="306" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" fill="#111111" text-anchor="middle">Katup V4: [TUTUP]</text>
 <rect x="882" y="326" width="140" height="34" rx="2" fill="#F3F4F6" stroke="#111111" stroke-width="1.4" />
@@ -100,7 +100,7 @@
 <rect x="56" y="710" width="540" height="204" fill="#FFFFFF" stroke="#111111" stroke-width="1.5" />
 <rect x="56" y="710" width="540" height="26" fill="#E5E7EB" stroke="#111111" stroke-width="1.2" />
 <text x="326" y="727" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#111111" text-anchor="middle">REMOTE PARAMETER TUNING (MQTT -&gt; 3.0 -&gt; ESP32)</text>
-<text x="74" y="760" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="400" fill="#111111" text-anchor="start">Ambang Kering VWC (%)   :  [  45,0  ]     Jadwal RTC Pagi / Sore :  [ 06:30 ] / [ 16:30 ]</text>
+<text x="74" y="760" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="400" fill="#111111" text-anchor="start">Ambang Kering VWC (%)   :  [  21,0  ]     Jadwal RTC Pagi / Sore :  [ 06:30 ] / [ 16:30 ]</text>
 <text x="74" y="788" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="start">Koef. Kalibrasi a / b   :  [ 0,012 ] / [ 0,00004 ]   Batas Tekanan [P_min..P_max]: [ 0,4 ]..[ 2,8 ] bar</text>
 <text x="74" y="816" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="400" fill="#111111" text-anchor="start">Interval Auto End-Flush :  [ Setiap 3 Siklus ]       Durasi Bilas (dtk): [ 35 ]</text>
 <rect x="74" y="842" width="220" height="40" rx="2" fill="#111111" stroke="#111111" stroke-width="1.4" />
@@ -112,7 +112,7 @@
 <text x="844" y="727" font-family="Arial, Helvetica, sans-serif" font-size="10.2" font-weight="700" fill="#111111" text-anchor="middle">RIWAYAT ALARM &amp; SINKRONISASI TERBARU</text>
 <text x="630" y="762" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#111111" text-anchor="start">28/11 06:35  |  [OK]   Siram Pagi Selesai (P1:3.5L P2:9L P3:12L P4:12L)</text>
 <text x="630" y="790" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#111111" text-anchor="start">27/11 16:31  |  [INFO] Auto End-Flush VF 35 dtk (v = 0,68 m/s) Selesai</text>
-<text x="630" y="818" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#111111" text-anchor="start">26/11 16:33  |  [WARN] P1 VWC Cukup (64%) — Dilewati Otomatis</text>
+<text x="630" y="818" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#111111" text-anchor="start">26/11 16:33  |  [WARN] P1 VWC Cukup (36%) — Dilewati Otomatis</text>
 <text x="630" y="846" font-family="Arial, Helvetica, sans-serif" font-size="9.4" font-weight="400" fill="#111111" text-anchor="start">25/11 06:40  |  [SYNC] 4 Log Offline MicroSD Tersinkron ke Database</text>
 <rect x="630" y="868" width="428" height="30" rx="2" fill="#FAFAFA" stroke="#111111" stroke-width="1.1" />
 <text x="844.0" y="886.325" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#111111" text-anchor="middle">[ Ekspor Laporan CSV Evaluasi Uji P1–P4 ]</text>
@@ -131,22 +131,22 @@
 <text x="1449.0" y="297.5" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#FFFFFF" text-anchor="middle">(Matikan Semua)</text>
 <rect x="1174" y="332" width="362" height="54" fill="#FFFFFF" stroke="#111111" stroke-width="1.3" />
 <text x="1188" y="354" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="start">P1 (46 cm)</text>
-<text x="1188" y="372" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">VWC 42% · 27C</text>
+<text x="1188" y="372" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">VWC 25% · 27C</text>
 <rect x="1424" y="343" width="98" height="32" rx="2" fill="#F3F4F6" stroke="#111111" stroke-width="1.1" />
 <text x="1473.0" y="362.22" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="700" fill="#111111" text-anchor="middle">Target 3–4 L</text>
 <rect x="1174" y="398" width="362" height="54" fill="#FFFFFF" stroke="#111111" stroke-width="1.3" />
 <text x="1188" y="420" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="start">P2 (100 cm)</text>
-<text x="1188" y="438" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">VWC 48% · 27C</text>
+<text x="1188" y="438" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">VWC 27% · 27C</text>
 <rect x="1424" y="409" width="98" height="32" rx="2" fill="#F3F4F6" stroke="#111111" stroke-width="1.1" />
 <text x="1473.0" y="428.22" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="700" fill="#111111" text-anchor="middle">Target 8–10 L</text>
 <rect x="1174" y="464" width="362" height="54" fill="#FFFFFF" stroke="#111111" stroke-width="1.3" />
 <text x="1188" y="486" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="start">P3 (250 cm)</text>
-<text x="1188" y="504" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">VWC 58% · 26C</text>
+<text x="1188" y="504" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">VWC 32% · 26C</text>
 <rect x="1424" y="475" width="98" height="32" rx="2" fill="#F3F4F6" stroke="#111111" stroke-width="1.1" />
 <text x="1473.0" y="494.22" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="700" fill="#111111" text-anchor="middle">Target 12–15 L</text>
 <rect x="1174" y="530" width="362" height="54" fill="#FFFFFF" stroke="#111111" stroke-width="1.3" />
 <text x="1188" y="552" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="start">P4 (210 cm)</text>
-<text x="1188" y="570" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">VWC 51% · 26C</text>
+<text x="1188" y="570" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">VWC 29% · 26C</text>
 <rect x="1424" y="541" width="98" height="32" rx="2" fill="#F3F4F6" stroke="#111111" stroke-width="1.1" />
 <text x="1473.0" y="560.22" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="700" fill="#111111" text-anchor="middle">Target 12–15 L</text>
 <rect x="1174" y="608" width="362" height="130" fill="#FFFFFF" stroke="#111111" stroke-width="1.3" />

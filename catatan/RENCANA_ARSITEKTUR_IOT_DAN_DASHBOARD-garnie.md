@@ -3,7 +3,7 @@
 **Disusun oleh:** Muhammad Al Qarnie (`Anggota 3` — Software, Jaringan IoT, Basis Data, & Dashboard UI)  
 **Tanggal:** 28 November 2026  
 **Lokasi Penyimpanan Berkas:** `CD (Capstone Design)/catatan/RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md` *(memakai akhiran `-garnie` agar tidak menimpa atau menghambat berkas kerja rekan tim pada `CD-3`)*  
-**Status:** Dokumen acuan teknis subsistem perangkat lunak & IoT menuju penyusunan **ERD + Spesifikasi Field Database (`Prioritas #2a`)**, **Wireframe UI Dashboard (`Prioritas #2b`)**, dan **Subbab `1.3.4` naskah final `CD-3`**.
+**Status:** Dokumen acuan teknis subsistem perangkat lunak & IoT yang diselaraskan penuh dengan [`SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md`](SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md) (**DFD 0/1**, **7 Tabel `3NF` + ERD**, **Wireframe UI**, dan **Subbab `1.3.4` naskah final `CD-3`**).
 
 **Dokumen Internal Terkait:**
 - Sumber Kebenaran Solusi & Matriks: [`README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md`](README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md)
@@ -34,7 +34,7 @@ Tim menetapkan **Alternatif 1 (*Precision Surface Drip / FDI*)** pada `Zona Uji 
 
 | Opsi Platform IoT / UI | Kelebihan Singkat | Alasan Tidak Dipilih sebagai Arsitektur Utama | Referensi Pembanding |
 |---|---|---|---|
-| **Terpilih: Web Dashboard Responsif (*Mobile-First*) + MQTT + DB Sendiri** | • Satu aplikasi melayani HP mitra (`E3`) dan laptop pengamat/penguji (`E4`).<br>• Kontrol penuh atas skema DB `5+` tabel (`sensor_logs`, `irrigation_events`, `fault_alerts`, `growth_records`, `system_config`, `trees`).<br>• Mendukung *backfill* timestamp asli `RTC DS3231` dari `microSD`.<br>• Menembus CGNAT 4G via koneksi *outbound* MQTT & memenuhi bobot kedalaman CE (`K5 = 15%`). | Membutuhkan perancangan skema API, topik MQTT, dan ERD secara mandiri oleh Anggota 3 *(tetap sangat layak diselesaikan dalam jadwal TA `<= 6 bulan`)*. | `García et al. (2020)` (`R-05`), `Bajenaru et al. (2025)` (`N-02`), `Borankulova et al. (2025)` (`N-04`), `Sharma et al. (2026)` (`N-03`), `Ghanghas et al. (2026)` (`N-05`). |
+| **Terpilih: Web Dashboard Responsif (*Mobile-First*) + MQTT + DB Sendiri** | • Satu aplikasi melayani HP mitra (`E3`) dan laptop pengamat/penguji (`E4`).<br>• Kontrol penuh atas skema DB `7` tabel `3NF` (`trees`, `sensor_logs`, `irrigation_events`, `fault_alerts`, `growth_records`, `system_config`, `users`).<br>• Mendukung *backfill* timestamp asli `RTC DS3231` dari `microSD` dengan anti-duplikasi `UQ1`.<br>• Menembus CGNAT 4G via koneksi *outbound* MQTT & memenuhi bobot kedalaman CE (`K5 = 15%`). | Membutuhkan perancangan skema API, topik MQTT, dan ERD secara mandiri oleh Anggota 3 *(tetap sangat layak diselesaikan dalam jadwal TA `<= 6 bulan`)*. | `García et al. (2020)` (`R-05`), `Bajenaru et al. (2025)` (`N-02`), `Borankulova et al. (2025)` (`N-04`), `Sharma et al. (2026)` (`N-03`), `Ghanghas et al. (2026)` (`N-05`). |
 | *Cloud No-Code/Widget* (mis. Blynk, Arduino Cloud / ThingsBoard tier gratis) | Cepat dibuat untuk prototipe tombol & grafik dasar. | • Paket gratis membatasi jumlah *widget/pin* dan masa retensi histori *(padahal uji TA berjalan berbulan-bulan)*.<br>• Tidak fleksibel untuk input tabel agronomi pohon kontrol (`E4`), *backfill* timestamp `RTC` dari `microSD`, dan analisis komparasi `P1–P4`.<br>• Terlalu dangkal dari sisi rekayasa perangkat lunak S1 Teknik Komputer. | `Pereira, Chaari, & Daroge (2023)` (`N-01`, memakai Blynk + Wi-Fi tanpa 4G/MicroSD/DB uji tumbuh). |
 | Aplikasi *Mobile Native* (Android APK / Flutter terpisah) | Akses fitur native ponsel dan ikon aplikasi langsung. | Menggandakan pekerjaan jika tetap butuh panel web laptop untuk `E4. Tim Pengamat` & penguji, menyulitkan pengguna iOS, serta mengharuskan instal ulang APK tiap pembaruan UI. | — |
 | *Web Server* Lokal di ESP32 (hanya Wi-Fi AP/LAN kebun) | Tanpa server eksternal. | **Gagal memenuhi syarat pemantauan & *remote parameter tuning* jarak jauh (Bojongsoang ↔ Subang)** karena jaringan seluler 4G berada di balik CGNAT dan tidak memiliki IP publik statis. | — |
@@ -48,7 +48,7 @@ Arsitektur perangkat lunak ini terikat langsung pada **5 Proses** dan **4 Data S
 
 1. **Akuisisi & Kalibrasi Sensor (`Proses 1.0` ↔ `State S2: READ_CALIB`):**
    - Pada jadwal `RTC DS3231` (atau pemicu manual), ESP32 membaca `4` sensor lengas via `ADS1115` (`N = 10` *moving average*, `Dafonte et al., 2024` `R-01`) dan `4` sensor `DS18B20`.
-   - Nilai `ADC` mentah dikonversi ke `% VWC` menggunakan parameter kalibrasi tanah merah Ciberes yang disimpan di memori lokal ESP32 dan dapat diperbarui lewat **`D3: DB Konfigurasi`** (`m, c` atau model hiperbolik $y = 1/(a+bx)$, `Duarte et al., 2021` `A-13`, `Kumar et al., 2025` `A-12`, `Zakaria et al., 2026` `R-03`).
+   - Nilai `ADC` mentah dikonversi ke `% VWC` menggunakan parameter kalibrasi tanah merah Ciberes yang disimpan di memori lokal ESP32 (`calib_a`, `calib_b` per sensor di `trees`, atau *fallback* `default_calib_a/b` di `system_config`) dan dapat diperbarui lewat **`D3: DB Konfigurasi`** menggunakan model hiperbolik $y = 1/(a+bx)$ (`Duarte et al., 2021` `A-13`, `Kumar et al., 2025` `A-12`, `Zakaria et al., 2026` `R-03`).
 2. **Kendali Fuzzy, *Pulse Drip*, & Proteksi Mampet (`Proses 2.0` ↔ `State S3–S8`):**
    - Keputusan menyiram didasarkan murni pada **`VWC < Ambang`** (tanpa sensor hujan).
    - Fuzzy menghitung target volume `V_target(i)` (mengakomodasi dosis aman pohon kerdil `P1` `46 cm` dibanding `P2–P4`).
@@ -59,8 +59,8 @@ Arsitektur perangkat lunak ini terikat langsung pada **5 Proses** dan **4 Data S
    - Jika koneksi `Wi-Fi → Router 4G → MQTT Broker` tersambung, ESP32 mempublikasikan pesan tertunda secara bertahap (*FIFO batching* agar tidak membanjiri RAM ESP32) dan menandai `sync_flag = 1` setelah menerima *PUBACK* (`QoS 1`).
    - Jika terputus, FSM tetap kembali ke `S1: IDLE` / menjalankan jadwal berikutnya sambil terus mengakumulasi log di `microSD` (*non-blocking reconnect*).
 4. **Backend *Ingestion* & Basis Data Terpusat (`D2`, `D3`, `D4`):**
-   - *Backend worker* berlangganan (*subscribe*) ke topik MQTT, melakukan validasi skema JSON, melakukan **deduplikasi idempoten** berbasis `(device_id, seq_id, ts)` bila ada paket kirim ulang, lalu menyisipkan ke tabel **`D2: DB Operasional`**.
-   - Saat **`E4. Tim Pengamat`** menginput data pertumbuhan tinggi/buah atau koefisien kalibrasi baru via Web Dashboard, backend menyimpannya ke **`D4: DB Pertumbuhan`** atau **`D3: DB Konfigurasi`**. Pembaruan konfigurasi di `D3` dipublikasikan ke topik konfigurasi MQTT (`retained = true`) agar ESP32 langsung menerapkannya.
+   - *Backend worker* berlangganan (*subscribe*) ke topik MQTT, melakukan validasi skema JSON, melakukan **deduplikasi idempoten** berbasis kunci unik komposit **`UQ1`** (`sensor_logs`: `(tree_id, recorded_at)`; `irrigation_events`: `(event_type, started_at)`; `fault_alerts`: `(fault_code, created_at)`) bila ada paket kirim ulang, lalu menyisipkan ke tabel **`D2: DB Operasional`** (dengan pencocokan `event_started_at` untuk mengisi `fault_alerts.event_id` saat *backfill*).
+   - Saat **`E4. Tim Pengamat`** menginput data pertumbuhan tinggi/buah atau koefisien kalibrasi baru via Web Dashboard, backend menyimpannya ke **`D4: DB Pertumbuhan`** (`growth_records`) atau **`D3: DB Konfigurasi`** (`system_config` + `trees.calib_a/b`). Pembaruan konfigurasi di `D3` dipublikasikan ke topik konfigurasi MQTT (`retained = true`) agar ESP32 langsung menerapkannya melalui gerbang `3.0 Bridge MQTT`.
 5. **Penyajian Dashboard & Kontrol Jarak Jauh (`Proses 5.0` ↔ `E3` & `E4`):**
    - Dashboard membaca histori dan status terbaru dari `D2`, `D3`, dan `D4` lewat REST API, serta menerima pembaruan *real-time* (status pompa, katup aktif, pembacaan terakhir, atau alarm darurat) melalui WebSocket / MQTT *bridge*.
 
@@ -70,14 +70,14 @@ Arsitektur perangkat lunak ini terikat langsung pada **5 Proses** dan **4 Data S
 
 Seluruh komunikasi memakai prefiks topik terstruktur untuk memudahkan ekspansi jika kelak `Kebun Kecil` bertambah dari `Zona 1` (`z1`) ke `Zona 2..N` (`72–73` pohon).
 
-| Topik MQTT | Arah | QoS / Retain | Isi *Payload* JSON Ringkas | Tujuan Store / Aksi |
+| Topik MQTT | Arah | QoS / Retain | Isi *Payload* JSON Ringkas *(Selaras Kolom ERD `3NF`)* | Tujuan Store / Aksi |
 |---|---|---|---|---|
-| `limau/z1/telemetry/sensors` | `ESP32 → Broker` | `QoS 1`, `retain=false` | `{"seq":1042,"ts":"2026-12-15T06:00:05+07:00","backfill":false,"readings":[{"tree":"P1","adc":2310,"vwc":24.8,"temp_c":26.4}, ...]}` | `D2` (`sensor_logs`) |
-| `limau/z1/telemetry/irrigation` | `ESP32 → Broker` | `QoS 1`, `retain=false` | `{"seq":1043,"tree":"P3","mode":"AUTO_FUZZY","start_ts":"...","end_ts":"...","target_l":12.0,"actual_l":11.8,"pulses":3,"status":"DONE"}` | `D2` (`irrigation_events`) |
-| `limau/z1/alerts/fault` | `ESP32 → Broker` | `QoS 1`, `retain=false` | `{"seq":1044,"ts":"...","code":"BRANCH_CLOG","branch":"V2","flow_lpm":0.18,"pressure_bar":2.45,"action":"SKIP_CONTINUE"}` | `D2` (`fault_alerts`) + Notifikasi Web |
-| `limau/z1/status/heartbeat` | `ESP32 → Broker` | `QoS 1`, `retain=true` *(+ LWT `offline`)* | `{"ts":"...","online":true,"fsm":"S1_IDLE","pump":false,"valve":"NONE","rssi_wifi":-58,"sd_pending":0}` | Status *online/offline* panel di Header UI |
-| `limau/z1/cmd/control` | `Backend → ESP32` | `QoS 1`, `retain=false` | `{"cmd_id":"c-99","action":"MANUAL_WATER" \| "RUN_FLUSH" \| "EMERGENCY_STOP","tree":"P2","limit_l":5.0}` | Trigger `Proses 2.0` (`S4` / `S8`) |
-| `limau/z1/cmd/config` | `Backend → ESP32` | `QoS 1`, `retain=true` | `{"ver":4,"vwc_min":22.0,"vwc_max":35.0,"pulse_max_l":5.0,"flush_sec":40,"p_min_bar":0.6,"p_max_bar":2.2,"calib":{"P1":{"a":...,"b":...},"k_tajuk":...}}` | Sinkron `D3` → memori NVS/EEPROM ESP32 |
+| `limau/z1/telemetry/sensors` | `ESP32 → Broker` | `QoS 1`, `retain=false` | `{"seq":1042,"recorded_at":"2026-12-15T06:00:05+07:00","is_offline_sync":0,"flow_lpm":0.00,"pressure_bar":0.00,"readings":[{"tree_code":"P1","raw_adc":2310,"vwc_pct":24.80,"soil_temp_c":26.40}, ...]}` | `D2` (`sensor_logs`) |
+| `limau/z1/telemetry/irrigation` | `ESP32 → Broker` | `QoS 1`, `retain=false` | **Siram:** `{"seq":1043,"event_type":"IRRIGATION","tree_code":"P3","config_id":4,"trigger_mode":"AUTO_RTC","triggered_by":null,"started_at":"...","ended_at":"...","target_vol_l":14.00,"delivered_vol_l":13.90,"pulse_count":3,"duration_s":495,"flush_executed":1}`<br>**Bilas `VF`:** `{"seq":1044,"event_type":"END_FLUSH","tree_code":null,"config_id":4,"trigger_mode":"AUTO_RTC","triggered_by":null,"started_at":"...","ended_at":"...","target_vol_l":4.00,"delivered_vol_l":3.95,"pulse_count":0,"duration_s":35,"flush_executed":1}` | `D2` (`irrigation_events`) |
+| `limau/z1/alerts/fault` | `ESP32 → Broker` | `QoS 1`, `retain=false` | `{"seq":1045,"created_at":"2026-12-15T06:03:12+07:00","fault_code":"BRANCH_CLOG","tree_code":"P2","event_started_at":"2026-12-15T06:02:10+07:00","flow_lpm":0.18,"pressure_bar":2.45,"action_taken":"SKIP_TREE"}` | `D2` (`fault_alerts`) + Notifikasi Web |
+| `limau/z1/status/heartbeat` | `ESP32 → Broker` | `QoS 1`, `retain=true` *(+ LWT `offline`)* | `{"ts":"...","online":true,"fsm":"S1_IDLE","pump_ssr":false,"active_valve":"NONE","rssi_wifi":-58,"sd_pending":0}` | Status *online/offline* panel di Header UI |
+| `limau/z1/cmd/control` | `Backend → ESP32` | `QoS 1`, `retain=false` | `{"cmd_id":"c-99","triggered_by":2,"action":"MANUAL_WATER" \| "RUN_FLUSH" \| "EMERGENCY_STOP","tree_code":"P2","target_vol_l":5.00}` | Trigger `Proses 2.0` (`S4` / `S7` / `S8`) via `3.0` |
+| `limau/z1/cmd/config` | `Backend → ESP32` | `QoS 1`, `retain=true` | `{"config_id":4,"updated_by":4,"vwc_dry_pct":21.0,"vwc_fc_pct":35.0,"pulse_max_l":5.00,"p_min_bar":0.60,"p_max_bar":2.20,"rtc_pagi":"06:30:00","rtc_sore":"16:30:00","flush_interval_cycles":3,"flush_duration_s":35,"default_calib":{"a":0.012,"b":0.00004},"trees":{"P1":{"dose_min_l":3.00,"dose_max_l":4.00,"calib_a":...,"calib_b":...}}}` | Sinkron `D3` → NVS ESP32 via `3.0 Bridge MQTT` |
 
 > **Peran *Last Will and Testament (LWT)*:** Broker MQTT disetel agar otomatis menerbitkan `{"online":false}` pada topik `heartbeat` apabila `ESP32` putus koneksi mendadak melewati batas *keep-alive*, sehingga mitra dan tim langsung mengetahui di dashboard apabila listrik kebun padam atau modem 4G mati *(dan log kebun sedang dialihkan ke `microSD`)*.
 
@@ -98,21 +98,22 @@ Antarmuka dibagi berdasarkan peran pengguna pada DFD (`E3` vs `E4`) dalam satu a
 ### B. Tampilan Tim Pengamat & Penguji (`E4` — Fokus *Analytical Desktop/Tablet*)
 1. **Grafik Seri Waktu (*Time-Series*):** Grafik tren `% VWC` & suhu tanah `P1–P4` (rentang 24 jam, 7 hari, 30 hari, 6 bulan) yang dapat di-*overlay* dengan momen penyiraman (`irrigation_events`).
 2. **Halaman Uji Banding Pertumbuhan (`P1–P4` vs Kontrol `K1–K4`):** Form input berkala untuk Anggota 1 / Pengamat (tanggal ukur, pohon `P1–P4` atau `K1–K4`, tinggi `cm`, lingkar/tajuk, jumlah/status buah, catatan) + grafik perbandingan laju tumbuh untuk pembuktian TA.
-3. **Halaman *Remote Tuning* & Kalibrasi (`D3: system_config`):** Form ubah ambang `VWC`, batas kuota *pulse*, durasi *Auto End-Flush*, batas tekanan `[P_min, P_max]`, `k_tajuk`, dan koefisien kalibrasi tanah merah per sensor, disertai riwayat versi konfigurasi.
+3. **Halaman *Remote Tuning* & Kalibrasi (`D3: system_config` & `trees`):** Form ubah ambang `vwc_dry_pct` / `vwc_fc_pct`, batas `pulse_max_l`, `flush_interval_cycles` & `flush_duration_s`, batas tekanan `[p_min_bar, p_max_bar]`, dosis `dose_min_l/dose_max_l`, serta koefisien kalibrasi `calib_a, calib_b` per sensor, disertai riwayat versi konfigurasi (`config_id`).
 4. **Ekspor Data & Laporan Uji:** Unduh dataset mentah/bersih ke format `.csv` untuk analisis `Python` dan pelaporan evaluasi ke pembimbing.
 
 ---
 
-## 5. Jembatan ke Desain Basis Data (`Prioritas #2a: ERD`)
+## 5. Jembatan ke Desain Basis Data (`ERD 7 Tabel 3NF`)
 
-Menyelaraskan `Tabel 1.14` di draf `CD-3` dengan DFD Level 1 (`D2`, `D3`, `D4`) serta kebutuhan uji banding `4` pohon sampel + `4` pohon kontrol, struktur tabel logis di basis data terpusat ditingkatkan menjadi **6 tabel terhubung (3NF)**:
+Menyelaraskan `Tabel 1.14` di draf `CD-3` dengan DFD Level 1 (`D2`, `D3`, `D4`) serta kebutuhan uji banding `4` pohon sampel + `4` pohon kontrol dan manajemen peran pengguna, struktur basis data terpusat ditetapkan menjadi **`7` tabel terhubung (`3NF`)** (rincian field lengkap dan ERD lihat [`SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md`](SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md) & [`erd_database_kebun_kecil.png`](erd_database_kebun_kecil.png)):
 
-1. **`trees` (Master Pohon — pengikat relasi `1:N`):** Menyimpan identitas `P1–P4` (*grup `SAMPLE`*, memiliki katup `V1–V4` & sensor `S1–S4`) dan `K1–K4` (*grup `CONTROL`*, penyiraman manual pembanding), tinggi awal, dan faktor skala tajuk `k_tajuk`.
-2. **`sensor_logs` (`D2`):** Rekaman waktu asli `RTC` (`logged_at`), `seq_id`, `raw_adc`, `vwc_pct`, `temp_c`, `pressure_bar`, serta `synced_from_sd` / `received_at`.
-3. **`irrigation_events` (`D2`):** Rekaman siklus `start_ts`, `end_ts`, `mode` (`AUTO_FUZZY`, `MANUAL_WEB`, `MANUAL_S13`, `END_FLUSH`), `target_l`, `actual_l`, `pulses`, dan `status`.
-4. **`fault_alerts` (`D2`):** Rekaman anomali `fault_code` (`DRY_RUN`, `BRANCH_CLOG`, `FILTER_DELTA_P`, `EMERGENCY_STOP`), `branch_code`, `flow_lpm`, `pressure_bar`, `resolved`, `resolved_at`, dan catatan tindakan.
-5. **`growth_records` (`D4`):** Rekaman pertumbuhan berkala oleh `E4` untuk **baik `P1–P4` maupun `K1–K4`** (`measured_date`, `height_cm`, `fruit_status`, `fruit_count`, `notes`, `observer_name`).
-6. **`system_config` (`D3`):** Menyimpan parameter global Fuzzy, kuota *pulse*, durasi bilas, batas `[P_min, P_max]`, serta konfigurasi/koefisien kalibrasi sensor per pohon (`config_version`, `updated_by`, `updated_at`).
+1. **`trees` (Master Pohon — pengikat relasi `1:N` / `0..1:N`):** Menyimpan identitas `P1–P4` (*grup `'SAMPLE'`*, memiliki `valve_gpio` `13, 14, 25, 32` & `sensor_channel` `ADS1115 0..3`) dan `K1–K4` (*grup `'CONTROL'`*), `initial_height_cm`, dosis adaptif (`dose_min_l`, `dose_max_l`), koefisien kalibrasi individual (`calib_a`, `calib_b`), serta `status_health`.
+2. **`sensor_logs` (`D2`):** Rekaman waktu asli `RTC DS3231` (`recorded_at`), `raw_adc`, `vwc_pct`, `soil_temp_c`, `flow_lpm`, `pressure_bar`, serta `is_offline_sync` dengan kunci anti-duplikasi `UQ1(tree_id, recorded_at)`.
+3. **`irrigation_events` (`D2`):** Rekaman siklus `started_at`, `ended_at`, `event_type` (`'IRRIGATION'`, `'END_FLUSH'`), `trigger_mode` (`'AUTO_RTC'`, `'BTN_S13'`, `'MQTT_APP'`), `target_vol_l`, `delivered_vol_l`, `pulse_count`, `duration_s`, `flush_executed`, `config_id`, `triggered_by`, serta `tree_id` (`NULL` khusus `'END_FLUSH'`) dengan `UQ1(event_type, started_at)`.
+4. **`fault_alerts` (`D2`):** Rekaman anomali `fault_code` (`'DRY_RUN'`, `'BRANCH_CLOG'`, `'P_LOW'`, `'P_HIGH'`, `'ESTOP'`), `tree_id`, `event_id`, `flow_lpm`, `pressure_bar`, `action_taken`, `resolved`, `resolved_by`, dan `created_at` dengan `UQ1(fault_code, created_at)`.
+5. **`growth_records` (`D4`):** Rekaman pertumbuhan berkala oleh `E4` (`observer_id`) untuk **baik `P1–P4` maupun `K1–K4`** (`measured_at`, `height_cm`, `fruit_count`, `fruit_grade`, `stem_diam_mm`).
+6. **`system_config` (`D3`):** Menyimpan versi parameter global (`config_id`, `updated_by`, `vwc_dry_pct`, `vwc_fc_pct`, `default_calib_a`, `default_calib_b`, `pulse_max_l`, `p_min_bar`, `p_max_bar`, `rtc_pagi`, `rtc_sore`, `flush_interval_cycles`, `flush_duration_s`, `updated_at`).
+7. **`users` (`E3` & `E4`):** Menyimpan akun pengguna dashboard (`user_id`, `username`, `full_name`, `password_hash`, `role` `'MITRA' | 'PENGAMAT' | 'ADMIN'`, `is_active`, `created_at`) untuk kontrol akses serta jejak audit `triggered_by`, `observer_id`, `resolved_by`, dan `updated_by`.
 
 ---
 

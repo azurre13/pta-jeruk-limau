@@ -4,7 +4,7 @@
 Repositori dokumentasi proyek capstone S1 Teknik Komputer Universitas Telkom untuk kebun jeruk limau di Ciberes, Kabupaten Subang, Jawa Barat. Fokus awal proyek pada **`Kebun Besar`** (`CD-1` & `CD-2`) kemudian disesuaikan pasca-survei menjadi fokus prototipe pada **`Kebun Kecil` (`1 Zona = 4 Pohon Sampel`)** sambil mempertahankan seluruh arsip data `Kebun Besar` sebagai jejak perubahan.
 
 **Pemilik repositori:** azurre13  
-**Status Saat Ini (`29 Nov 2026`):** **`CD-1` (26 hlm) & `CD-2` (26 hlm) Final ACC** disimpan utuh di [`dokumen/cd1/`](dokumen/cd1/) dan [`dokumen/cd2/`](dokumen/cd2/). Seluruh perancangan teknis **`CD-3` berbasis `Kebun Kecil`** sudah selaras dan terkunci lintas tim (`Daffa, Ariq, Qarnie`): **`3` Alternatif Solusi tervalidasi (`FDI: 4,65` vs `Micro-Bubbler + ETc: 4,35` vs `SDI: 4,15`)**, paket **Hardware** (Sumur Bor 2 Jalur, `SSR-25DA`, `SELV 12V`, `.kicad_sch`, Draw.io `1..4`, RAB `Paket A/B <= Rp5 jt`, dan **Simulasi Excel 6 Sheet**), paket **Software Non-OOP** (`DFD 0/1` seimbang, `ERD 3NF 6 Tabel`, `Wireframe UI Web/HP`, Draw.io `5..7`, & rencana MQTT/PWA), serta **`>20` referensi terverifikasi**. Langkah berikutnya: pengukuran kedalaman sumur bor aktual, perakitan naskah final **`CD-3` (`tenggat Kamis, 10 Des 2026` + tanda tangan basah Pembimbing 1)**, lalu penggabungan **`CD1–3 Final`** untuk **SemPro (`7 Jan 2027`)**.
+**Status Saat Ini (`29 Nov 2026`):** **`CD-1` (26 hlm) & `CD-2` (26 hlm) Final ACC** disimpan utuh di [`dokumen/cd1/`](dokumen/cd1/) dan [`dokumen/cd2/`](dokumen/cd2/). Seluruh perancangan teknis **`CD-3` berbasis `Kebun Kecil`** sudah selaras dan terkunci lintas tim (`Daffa, Ariq, Qarnie`): **`3` Alternatif Solusi tervalidasi (`FDI: 4,65` vs `Micro-Bubbler + ETc: 4,35` vs `SDI: 4,15`)**, paket **Hardware** (Sumur Bor 2 Jalur, `SSR-25DA`, `SELV 12V`, `.kicad_sch`, Draw.io `1..4`, RAB `Paket A/B <= Rp5 jt`, dan **Simulasi Excel 6 Sheet**), paket **Software Non-OOP** (`DFD 0/1` seimbang, `ERD 3NF 7 Tabel`, `Wireframe UI Web/HP`, Draw.io `5..7`, & rencana MQTT/PWA), serta **`>20` referensi terverifikasi**. Langkah berikutnya: pengukuran kedalaman sumur bor aktual, perakitan naskah final **`CD-3` (`tenggat Kamis, 10 Des 2026` + tanda tangan basah Pembimbing 1)**, lalu penggabungan **`CD1–3 Final`** untuk **SemPro (`7 Jan 2027`)**.
 
 ## Membuka di Antigravity atau AI lain
 
@@ -27,7 +27,7 @@ Buka folder proyek (`C:/Users/daffa/Documents/pta-jeruk-limau` atau `D:/UserData
   - [Daftar Alat, Bahan, & RAB 2 Fase + Proyeksi 73 Pohon](catatan/DAFTAR_ALAT_DAN_RAB_CD3_KEBUN_KECIL.md)
 - **Perancangan Software, IoT, Basis Data, & UI (Non-OOP):**
   - [Rencana Arsitektur IoT & Dashboard (`-garnie`)](catatan/RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md) · [Review & Saran CD-3 (`-garnie`)](catatan/Review_dan_Saran_CD3_Kebun_Kecil-garnie.md)
-  - [Spesifikasi Lengkap DFD 0/1, 6 Tabel ERD 3NF, & Wireframe UI](catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md)
+  - [Spesifikasi Lengkap DFD 0/1, 7 Tabel ERD 3NF, & Wireframe UI](catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md)
   - [Diagram Blok (PNG)](catatan/diagram_blok_sistem_kebun_kecil.png) · [Flowchart (PNG)](catatan/flowchart_sistem_kebun_kecil.png) · [DFD Level 0 (PNG)](catatan/dfd_level0_sistem_kebun_kecil.png) · [DFD Level 1 (PNG)](catatan/dfd_level1_sistem_kebun_kecil.png) · [ERD 3NF (PNG)](catatan/erd_database_kebun_kecil.png) · [Wireframe UI (PNG)](catatan/wireframe_ui_dashboard_kebun_kecil.png)
   - [Folder Berkas Editable Draw.io (`1..7`)](catatan/editable_drawio/)
 - **Konteks AI, Pustaka, & Arsip Data Mitra:**

@@ -38,7 +38,7 @@ Memenuhi syarat perancangan basis data perkuliahan *Capstone Design 3* (tabel sp
 |---|---|---:|---|---|---|
 | `tree_id` | `INT` | `11` | `PK` | `NOT NULL` | `AUTO_INCREMENT`, ID pohon (`1..4` sampel, `5..8` kontrol) |
 | `tree_code` | `VARCHAR` | `10` | `UQ` | `NOT NULL` | Kode pohon (`'P1'..'P4'` sampel sistem, `'K1'..'K4'` kontrol manual) |
-| `tree_group` | `ENUM` | `10` | — | `NOT NULL` | Kelompok uji banding TA (`'SAMPLE'`, `'CONTROL'`) |
+| `tree_group` | `ENUM('SAMPLE','CONTROL')` | `—` | — | `NOT NULL` | Kelompok uji banding TA (`'SAMPLE'` utk `P1–P4`, `'CONTROL'` utk `K1–K4`) |
 | `initial_height_cm` | `DECIMAL` | `5,1` | — | `NOT NULL` | Tinggi awal survei (`46.0`, `100.0`, `250.0`, `210.0` cm utk sampel & ukur awal kontrol) |
 | `dose_min_l` | `DECIMAL` | `4,2` | — | `NULL` | Batas bawah dosis adaptif (`3.00`/`8.00`/`12.00` L; `NULL` utk `'CONTROL'`) |
 | `dose_max_l` | `DECIMAL` | `4,2` | — | `NULL` | Batas atas dosis adaptif (`4.00`/`10.00`/`15.00` L; `NULL` utk `'CONTROL'`) |
@@ -46,7 +46,7 @@ Memenuhi syarat perancangan basis data perkuliahan *Capstone Design 3* (tabel sp
 | `sensor_channel` | `TINYINT` | `2` | — | `NULL` | Kanal ADC `ADS1115` sensor lengas (`0..3` utk `A0..A3`; `NULL` utk `'CONTROL'`) |
 | `calib_a` | `DECIMAL` | `10,6` | — | `NULL` | Konstanta `a` kalibrasi individual sensor ke-`i` pada $y=1/(a+bx)$ (`NULL` utk `'CONTROL'`) |
 | `calib_b` | `DECIMAL` | `10,6` | — | `NULL` | Konstanta `b` kalibrasi individual sensor ke-`i` pada $y=1/(a+bx)$ (`NULL` utk `'CONTROL'`) |
-| `status_health` | `ENUM` | `20` | — | `NOT NULL` | Kondisi awal tanaman (`'BAIK'`, `'KERDIL'`) |
+| `status_health` | `ENUM('BAIK','KERDIL')` | `—` | — | `NOT NULL` | Kondisi awal tanaman (`'BAIK'`, `'KERDIL'`) |
 
 ### 2.2 Tabel `sensor_logs` (Telemetri Periodik Tiap `10 Menit`)
 | Nama Field | Tipe Data | Panjang | Kunci | Null | Keterangan |
@@ -61,21 +61,22 @@ Memenuhi syarat perancangan basis data perkuliahan *Capstone Design 3* (tabel sp
 | `is_offline_sync` | `BOOLEAN` | `1` | — | `NOT NULL` | Penanda `1` jika berasal dari unggah ulang *buffer* `MicroSD` |
 | `recorded_at` | `DATETIME` | — | `UQ1` | `NOT NULL` | Stempel waktu akurat `RTC DS3231` (`UQ1(tree_id, recorded_at)` cegah duplikasi *backfill*) |
 
-### 2.3 Tabel `irrigation_events` (Riwayat Siklus Penyiraman & Bilas)
+### 2.3 Tabel `irrigation_events` (Riwayat Siklus Penyiraman & Bilas `Auto End-Flush VF`)
 | Nama Field | Tipe Data | Panjang | Kunci | Null | Keterangan |
 |---|---|---:|---|---|---|
-| `event_id` | `BIGINT` | `20` | `PK` | `NOT NULL` | `AUTO_INCREMENT`, ID unik peristiwa penyiraman |
-| `tree_id` | `INT` | `11` | `FK, UQ1` | `NOT NULL` | Relasi ke `trees.tree_id` *(kelompok `'SAMPLE'` `P1–P4`)* |
-| `config_id` | `INT` | `11` | `FK` | `NOT NULL` | Relasi ke `system_config.config_id` (versi parameter sistem yang berlaku saat siram) |
-| `triggered_by` | `INT` | `11` | `FK` | `NULL` | Relasi ke `users.user_id` (`NULL` utk `AUTO_RTC`/`BTN_S13`; terisi bila `MQTT_APP`) |
-| `trigger_mode` | `ENUM` | `15` | — | `NOT NULL` | Pemicu siklus (`'AUTO_RTC'`, `'BTN_S13'`, `'MQTT_APP'`) |
-| `target_vol_l` | `DECIMAL` | `5,2` | — | `NOT NULL` | Volume target hasil inferensi Fuzzy / manual (`L`) |
-| `delivered_vol_l` | `DECIMAL` | `5,2` | — | `NOT NULL` | Volume aktual terukur oleh `YF-B1` (`L`) |
-| `pulse_count` | `TINYINT` | `3` | — | `NOT NULL` | Jumlah putaran *Pulse Drip* (`maks 5 L/putaran`) |
-| `duration_s` | `INT` | `11` | — | `NOT NULL` | Total durasi katup aktif (detik) |
-| `flush_executed` | `BOOLEAN` | `1` | — | `NOT NULL` | Status apakah *Auto End-Flush `VF`* dijalankan pasca-siklus (`0/1`) |
-| `started_at` | `DATETIME` | — | `UQ1` | `NOT NULL` | Waktu `RTC` katup `Vi` mulai dibuka (`UQ1(tree_id, started_at)` anti-duplikasi) |
-| `ended_at` | `DATETIME` | — | — | `NULL` | Waktu pompa dimatikan & katup `Vi` ditutup |
+| `event_id` | `BIGINT` | `20` | `PK` | `NOT NULL` | `AUTO_INCREMENT`, ID unik peristiwa penyiraman atau bilas pipa |
+| `tree_id` | `INT` | `11` | `FK` | `NULL` | Relasi ke `trees.tree_id` (`1..4` `'SAMPLE'` utk `'IRRIGATION'`; **`NULL` utk bilas pipa induk `'END_FLUSH'`**) |
+| `config_id` | `INT` | `11` | `FK` | `NOT NULL` | Relasi ke `system_config.config_id` (versi parameter sistem yang berlaku saat eksekusi) |
+| `triggered_by` | `INT` | `11` | `FK` | `NULL` | Relasi ke `users.user_id` (`NULL` utk `AUTO_RTC`/`BTN_S13`; terisi bila `MQTT_APP` termasuk bilas manual `VF`) |
+| `event_type` | `ENUM('IRRIGATION','END_FLUSH')` | `—` | `UQ1` | `NOT NULL` | Jenis aksi (`'IRRIGATION'` utk siram pohon `V1–V4`; `'END_FLUSH'` utk bilas pipa induk via `VF`) |
+| `trigger_mode` | `ENUM('AUTO_RTC','BTN_S13','MQTT_APP')` | `—` | — | `NOT NULL` | Pemicu siklus (`'AUTO_RTC'`, `'BTN_S13'`, `'MQTT_APP'`) |
+| `target_vol_l` | `DECIMAL` | `5,2` | — | `NOT NULL` | Volume target hasil inferensi Fuzzy/manual (`L`), atau target bilas `VF` (`mis. 4,00` L) |
+| `delivered_vol_l` | `DECIMAL` | `5,2` | — | `NOT NULL` | Volume aktual terukur oleh `YF-B1` (`L`) baik untuk siram maupun bilas `VF` |
+| `pulse_count` | `TINYINT` | `3` | — | `NOT NULL` | Jumlah putaran *Pulse Drip* (`maks 5 L/putaran`; `0` utk `'END_FLUSH'`) |
+| `duration_s` | `INT` | `11` | — | `NOT NULL` | Akumulasi durasi katup aktif dalam detik (tidak termasuk jeda serap 15 mnt; `30–45` dtk utk `VF`) |
+| `flush_executed` | `BOOLEAN` | `1` | — | `NOT NULL` | Penanda `1` jika siklus `'IRRIGATION'` diikuti bilas `VF` (atau `1` pada baris `'END_FLUSH'`) |
+| `started_at` | `DATETIME` | `—` | `UQ1` | `NOT NULL` | Waktu `RTC` katup `Vi`/`VF` mulai dibuka (`UQ1(event_type, started_at)` anti-duplikasi saat `tree_id NULL`) |
+| `ended_at` | `DATETIME` | `—` | — | `NULL` | Waktu pompa dimatikan & katup `Vi`/`VF` ditutup |
 
 ### 2.4 Tabel `fault_alerts` (Log Anomali Hidrolika & *Emergency STOP*)
 | Nama Field | Tipe Data | Panjang | Kunci | Null | Keterangan |
@@ -84,7 +85,7 @@ Memenuhi syarat perancangan basis data perkuliahan *Capstone Design 3* (tabel sp
 | `tree_id` | `INT` | `11` | `FK` | `NULL` | Relasi ke `trees.tree_id` (`NULL` utk gangguan umum hulu `DRY_RUN`/`P_LOW`/`ESTOP`) |
 | `event_id` | `BIGINT` | `20` | `FK` | `NULL` | Relasi ke `irrigation_events.event_id` (`NULL` bila gangguan di luar sesi pohon) |
 | `resolved_by` | `INT` | `11` | `FK` | `NULL` | Relasi ke `users.user_id` (`NULL` hingga gangguan diverifikasi mitra/tim) |
-| `fault_code` | `ENUM` | `20` | `UQ1` | `NOT NULL` | `'DRY_RUN'`, `'BRANCH_CLOG'`, `'P_LOW'`, `'P_HIGH'`, `'ESTOP'` |
+| `fault_code` | `ENUM('DRY_RUN','BRANCH_CLOG','P_LOW','P_HIGH','ESTOP')` | `—` | `UQ1` | `NOT NULL` | Kode anomali hidrolika & *emergency stop* |
 | `pressure_bar` | `DECIMAL` | `4,2` | — | `NOT NULL` | Tekanan sesaat saat gangguan terdeteksi (`bar`) |
 | `flow_lpm` | `DECIMAL` | `5,2` | — | `NOT NULL` | Debit sesaat saat gangguan terdeteksi (`L/mnt`) |
 | `action_taken` | `VARCHAR` | `64` | — | `NOT NULL` | Aksi *failsafe* (`'STOP_ALL_CYCLE'`, `'SKIP_TREE'`, `'MANUAL_STOP'`) |
@@ -99,7 +100,7 @@ Memenuhi syarat perancangan basis data perkuliahan *Capstone Design 3* (tabel sp
 | `observer_id` | `INT` | `11` | `FK` | `NOT NULL` | Relasi ke `users.user_id` (petugas pencatat lapangan, mis. Ariq/Tim) |
 | `height_cm` | `DECIMAL` | `5,1` | — | `NOT NULL` | Tinggi pohon terukur meteran (`cm`) |
 | `fruit_count` | `SMALLINT` | `5` | — | `NOT NULL` | Jumlah buah terhitung per kunjungan |
-| `fruit_grade` | `ENUM` | `15` | — | `NOT NULL` | Fase buah (`'NIHIL'`, `'KECIL'`, `'BESAR'`, `'PANEN'`) |
+| `fruit_grade` | `ENUM('NIHIL','KECIL','BESAR','PANEN')` | `—` | — | `NOT NULL` | Fase buah (`'NIHIL'`, `'KECIL'`, `'BESAR'`, `'PANEN'`) |
 | `stem_diam_mm` | `DECIMAL` | `5,1` | — | `NULL` | Diameter batang bawah (`mm`, opsional pengamatan) |
 | `measured_at` | `DATE` | — | — | `NOT NULL` | Tanggal pengukuran lapangan |
 
@@ -128,7 +129,7 @@ Memenuhi syarat perancangan basis data perkuliahan *Capstone Design 3* (tabel sp
 | `username` | `VARCHAR` | `32` | `UQ` | `NOT NULL` | Nama akun login unik (`mitra_ciberes`, `qarnie`, `ariq`, `daffa`) |
 | `full_name` | `VARCHAR` | `64` | — | `NOT NULL` | Nama lengkap pengguna atau petugas kebun |
 | `password_hash` | `VARCHAR` | `255` | — | `NOT NULL` | Hash kata sandi login terenkripsi (*bcrypt / Argon2*) |
-| `role` | `ENUM` | `16` | — | `NOT NULL` | Peran akses sesuai DFD (`'MITRA'`, `'PENGAMAT'`, `'ADMIN'`) |
+| `role` | `ENUM('MITRA','PENGAMAT','ADMIN')` | `—` | — | `NOT NULL` | Peran akses sesuai DFD (`'MITRA'`, `'PENGAMAT'`, `'ADMIN'`) |
 | `is_active` | `BOOLEAN` | `1` | — | `NOT NULL` | Status aktif akun (`1` aktif, `0` nonaktif) |
 | `created_at` | `DATETIME` | — | — | `NOT NULL` | Stempel waktu pembuatan akun |
 

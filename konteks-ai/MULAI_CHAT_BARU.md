@@ -22,7 +22,7 @@
 
 ### C. Bacaan Tambahan Khusus Porsi *Software, IoT, DB, & UI* (`Qarnie`)
 - [`catatan/RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md`](../catatan/RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md) *(arsitektur 4 lapis, MQTT `QoS 1`, `MicroSD`, Web PWA, & sinkronisasi FSM)*
-- [`catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md`](../catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md) *(DFD 0/1 seimbang `5.0/D3 → 3.0 → 1.0/2.0`, spesifikasi 6 tabel `3NF + ERD`, & ringkasan Wireframe UI)*
+- [`catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md`](../catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md) *(DFD 0/1 seimbang `5.0/D3 → 3.0 → 1.0/2.0`, spesifikasi 7 tabel `3NF + ERD`, & ringkasan Wireframe UI)*
 - [`catatan/Review_dan_Saran_CD3_Kebun_Kecil-garnie.md`](../catatan/Review_dan_Saran_CD3_Kebun_Kecil-garnie.md) & [`sumber/referensi jurnal/draf/referensi_garnie_cd3/Kumpulan_Referensi_Terverifikasi_CD3_Kebun_Kecil-garnie.md`](../sumber/referensi%20jurnal/draf/referensi_garnie_cd3/Kumpulan_Referensi_Terverifikasi_CD3_Kebun_Kecil-garnie.md)
 
 ### D. Bacaan Pendamping (Hanya Jika Diperlukan)
@@ -40,7 +40,7 @@
 > Baca `AGENTS.md`, `konteks-ai/KONTEKS_PROYEK.md`, `catatan/Pembagian_Jobdesk_Tim_CD3_Kebun_Kecil.pdf`, `catatan/SPESIFIKASI_WIRING_PINOUT_DAN_SUMUR_BOR.md`, `catatan/DAFTAR_ALAT_DAN_RAB_CD3_KEBUN_KECIL.md`, dan `catatan/Simulasi_Hardware_CD3_Kebun_Kecil.xlsx`. Saya mengerjakan porsi **Hardware** (*desain mekanik/PCB/panel IP65, kelistrikan SELV, sensor tanah, pompa sumur bor 2 jalur*). Berikut data terbaru / tugas saya: [tulis tugas atau hasil ukur sumur di sini].
 
 ### Prompt C — Khusus Porsi *Software, IoT, Database, & Dashboard* (`Qarnie`)
-> Baca `AGENTS.md`, `konteks-ai/KONTEKS_PROYEK.md`, `catatan/Pembagian_Jobdesk_Tim_CD3_Kebun_Kecil.pdf`, `catatan/RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md`, dan `catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md`. Saya mengerjakan porsi **Software & IoT** (*firmware ESP32 Non-OOP, MQTT QoS 1 + MicroSD, ERD 6 tabel 3NF, dan Web Dashboard responsif*). Jangan ubah kesepakatan *hardware* yang sudah terkunci. Berikut tugas yang mau saya lanjutkan: [tulis tugas di sini].
+> Baca `AGENTS.md`, `konteks-ai/KONTEKS_PROYEK.md`, `catatan/Pembagian_Jobdesk_Tim_CD3_Kebun_Kecil.pdf`, `catatan/RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md`, dan `catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md`. Saya mengerjakan porsi **Software & IoT** (*firmware ESP32 Non-OOP, MQTT QoS 1 + MicroSD, ERD 7 tabel 3NF, dan Web Dashboard responsif*). Jangan ubah kesepakatan *hardware* yang sudah terkunci. Berikut tugas yang mau saya lanjutkan: [tulis tugas di sini].
 
 ---
 
@@ -57,7 +57,7 @@
 | [`catatan/SPESIFIKASI_WIRING_PINOUT_DAN_SUMUR_BOR.md`](../catatan/SPESIFIKASI_WIRING_PINOUT_DAN_SUMUR_BOR.md) & [`catatan/DAFTAR_ALAT_DAN_RAB_CD3_KEBUN_KECIL.md`](../catatan/DAFTAR_ALAT_DAN_RAB_CD3_KEBUN_KECIL.md) | **Paket Teknis Hardware**: netlist pin `ESP32`, sumur 2 jalur `SK-A/B+CV+BP`, `SSR-25DA`, RAB Fase 1 (`Paket A/B`), Fase 2, & ekspansi `73` pohon. |
 | [`catatan/editable_cad/panel_irigasi_kebun_kecil.kicad_sch`](../catatan/editable_cad/panel_irigasi_kebun_kecil.kicad_sch) | **Skematik KiCad Editable** (`ESP32`, `ADS1115`, `RTC`, `MicroSD`, `SSR-25DA`, `Relay 6-Ch`, komponen proteksi). |
 | [`catatan/editable_drawio/`](../catatan/editable_drawio/) | **7 Berkas `.drawio` Siap Edit** (`1` Diagram Blok, `2` Flowchart, `3` Pipa 2 Jalur, `4` Wiring & Layout Panel, `5` DFD 0/1, `6` ERD 3NF, `7` Wireframe UI). |
-| [`catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md`](../catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md) & [`catatan/RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md`](../catatan/RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md) | **Paket Teknis Software Non-OOP & IoT**: balancing DFD 0/1, kamus data 6 tabel `3NF + ERD`, Wireframe UI hitam-putih, MQTT `QoS 1`, & Web PWA. |
+| [`catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md`](../catatan/SPESIFIKASI_SOFTWARE_DFD_ERD_UI_CD3.md) & [`catatan/RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md`](../catatan/RENCANA_ARSITEKTUR_IOT_DAN_DASHBOARD-garnie.md) | **Paket Teknis Software Non-OOP & IoT**: balancing DFD 0/1, kamus data 7 tabel `3NF + ERD`, Wireframe UI hitam-putih, MQTT `QoS 1`, & Web PWA. |
 | [`catatan/DATA_KEBUN_KECIL_DAN_ZONA_4_POHON.md`](../catatan/DATA_KEBUN_KECIL_DAN_ZONA_4_POHON.md) & [`catatan/denah_kebun_kecil_2d.png`](../catatan/denah_kebun_kecil_2d.png) | **Induk Data `Kebun Kecil`**: `4` pohon `16 bln`, keliling `10,30 m`, jalur sumur `16,20 m`, & denah drone `~471 m²`. |
 | [`catatan/Pembagian_Jobdesk_Tim_CD3_Kebun_Kecil.pdf`](../catatan/Pembagian_Jobdesk_Tim_CD3_Kebun_Kecil.pdf) | **Jobdesk Tetap Tim** (`Ariq`, `Daffa`, `Qarnie`) & batas kerja komponen yang sama. |
 | [`catatan/HASIL_SURVEI_CIBERES_15_NOV_2026.md`](../catatan/HASIL_SURVEI_CIBERES_15_NOV_2026.md) & [`catatan/DATA_MITRA_LENGKAP.md`](../catatan/DATA_MITRA_LENGKAP.md) | Histori survei `15 Nov` & kamus data mitra / transkrip lengkap Audio 1/2 + sayuran *(terpisah dari kebun jeruk)*. |

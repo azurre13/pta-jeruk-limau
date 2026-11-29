@@ -41,10 +41,10 @@ Penjaga Jadwal Pagi/Sore &amp; Timestamp" style="rounded=1;arcSize=6;whiteSpace=
         <mxCell id="n33" value="BLOK PEMROSES — ESP32 (38-PIN)
 
 1. Akuisisi &amp; Kalibrasi Tanah Merah
-   VWC = m·ADC + c (ADS1115 I2C)
+   y = 1/(a+bx) (ADS1115 I2C)
 
 2. Algoritma Logika Fuzzy
-   Target Volume Adaptif (5–15 L/Pohon)
+   Target Volume Adaptif (3–15 L/Pohon)
 
 3. Kendali Sekuensial &amp; Pulse Drip
    Buka V1–V4 (1,5–2 L/mnt) + Jeda Serap

@@ -26,7 +26,7 @@ Kirim Heartbeat 4G" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=
         <mxCell id="n24" value="Baca 4 Lengas (S1–S4), 4 Suhu,
 &amp; Parameter Remote Tuning MQTT" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=16;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.5;fontColor=#111111;fontSize=10;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="205" y="558" width="320" height="52" as="geometry"/></mxCell>
         <mxCell id="n25" value="Konversi ADC -&gt; % VWC Tanah Merah
-(VWC = m·ADC + c, Moving Avg 10x)" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.5;fontColor=#111111;fontSize=11;" vertex="1" parent="1"><mxGeometry x="200" y="638" width="330" height="52" as="geometry"/></mxCell>
+(y = 1/(a+bx), Moving Avg 10x)" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.5;fontColor=#111111;fontSize=11;" vertex="1" parent="1"><mxGeometry x="200" y="638" width="330" height="52" as="geometry"/></mxCell>
         <mxCell id="n26" value="Ada Pohon Kering?
 (VWC &lt; Ambang)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f4f4f4;strokeColor=#111111;strokeWidth=1.5;fontColor=#111111;fontSize=10;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="240" y="718" width="250" height="82" as="geometry"/></mxCell>
         <mxCell id="n27" value="Simpan Log &quot;Lengas Cukup&quot; di MicroSD
