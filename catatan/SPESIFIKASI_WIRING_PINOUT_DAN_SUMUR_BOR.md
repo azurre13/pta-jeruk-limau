@@ -1,6 +1,6 @@
 # Spesifikasi Wiring Pin-to-Pin, Layout Panel IP65, & Cabang 2 Jalur Sumur Bor (`CD-3 Kebun Kecil`)
 
-**Tanggal Penyusunan:** 26 November 2026  
+**Tanggal Penyusunan:** 26 November 2026 *(Diperbarui `30 Nov 2026`: Sumur bor `12 m`, air jernih + tetap pakai *disc filter* `120–150 mesh`, Pompa Semi-Jet `250 W`)*  
 **Acuan Diagram & Berkas Sumber Siap Edit:**
 - **Skematik KiCad (`v7/8/9`):** [panel_irigasi_kebun_kecil.kicad_sch](editable_cad/panel_irigasi_kebun_kecil.kicad_sch)
 - **Berkas Mentah Draw.io (Edit Langsung Tanpa VS Code — Buka di Browser / `draw.io Desktop`):**
@@ -27,7 +27,7 @@ Seluruh penetapan pin di bawah menghindari pin `ADC2` (`GPIO 0, 2, 4, 12–15, 2
 | **`BTN_S13_STOP`** | `GPIO 16` | `1× Push Button IP65 S-13 / STOP` (pintu panel) | `3,3 V` (*Active-Low*) | `INPUT_PULLUP` + `C 100 nF` (*debounce*) | `2×0,5 mm²` internal pintu |
 | **`LED_RUN`, `LED_ALM`** | `GPIO 17`, `GPIO 2` | `LED Hijau (RUN/Wi-Fi)` & `LED Merah (ALARM)` | `3,3 V DC` | `2× Resistor 220 Ω` seri | `3×0,5 mm²` internal pintu |
 | **`SPI_SD`** | `18 (SCK), 19 (MISO), 23 (MOSI), 5 (CS)` | `Modul MicroSD Adapter + Kartu 16 GB` (`VCC 5 V`) | `5 V / 3,3 V` | Regulator `3,3V` bawaan modul `MicroSD` | *PCB socket / trace* `0,3 mm` |
-| **`CMD_SSR_PUMP`** | `GPIO 26` | **`SSR-25DA Zero-Crossing`** → `Pompa AC 220V (125W)` | `3,3V` → **`AC 220V`** | Terisolasi optik di `SSR-25DA` + `MCB 6A` + `ELCB 16A` | `NYYHY 2×1,5 mm²` + `Conduit 20 mm` |
+| **`CMD_SSR_PUMP`** | `GPIO 26` | **`SSR-25DA Zero-Crossing`** → `Pompa Semi-Jet AC 220V (250W, ~1,34 A)` | `3,3V` → **`AC 220V`** | Terisolasi optik di `SSR-25DA` + `MCB 6A` + `ELCB 16A` | `NYYHY 2×1,5 mm²` + `Conduit 20 mm` |
 | **`CMD_RLY_V1..V4`** | `GPIO 13, 14, 25, 32` | `Relay Ch-1..4` → `Katup Cabang V1–V4` (`12V DC`) | `12 V DC SELV` | `4× Flyback Diode 1N4007` antiparalel di terminal | `4× 2×0,75 mm²` (`<= 3,5 m`) |
 | **`CMD_RLY_VF`** | `GPIO 33` | `Relay Ch-5` → `Katup Bilas Auto End-Flush VF` (`12V DC`) | `12 V DC SELV` | `1× Flyback Diode 1N4007` antiparalel di terminal | `2×0,75 mm²` (`<= 5 m`) |
 | **`WIFI_4G`** | *(Internal Wi-Fi `2,4 GHz`)* | `Router / MiFi 4G` di dalam panel (`daya 5V`) | Nirkabel | Koneksi lokal `Wi-Fi` + *non-blocking reconnect* | Tanpa kabel ke `ESP32` |
@@ -36,7 +36,7 @@ Seluruh penetapan pin di bawah menghindari pin `ADC2` (`GPIO 0, 2, 4, 12–15, 2
 
 ## 2. Arsitektur Cabang 2 Jalur Sumur Bor (Sesuai Foto Lapangan)
 
-Mengacu pada dokumentasi lapangan [pipa sumur baru bangun.jpg](../sumber/dokumentasi/kebon%20kecil/pipa%20sumur%20baru%20bangun.jpg), sumber air di `Kebun Kecil` berupa **pipa sumur bor PVC tunggal (`~2"`)** yang keluar dari tanah *(spesifikasi kedalaman muka air dan jenis pompa akhir masih menunggu pengukuran langsung dan dapat disesuaikan kemudian)*.
+Mengacu pada dokumentasi lapangan [pipa sumur baru bangun.jpg](../sumber/dokumentasi/kebon%20kecil/pipa%20sumur%20baru%20bangun.jpg), sumber air di `Kebun Kecil` berupa **pipa sumur bor PVC tunggal (`~2"`)** dengan **kedalaman total pengeboran `12 m`** dan **kualitas air jernih** *(muka air statis desain `H_statis = 9,0 m`, total hisap + drawdown `10,5 m <= 11 m`, tetap wajib melewati **disc filter `120–150 mesh`** untuk mencegah partikel pasir halus/kerak menyumbat penetes)*.
 
 Agar sistem otomatis kita berjalan tanpa mengganggu kebiasaan pekerja kebun yang masih memakai **pompa bensin Alkon** untuk menyiram `~68–69` pohon lainnya, dipasang cabang **`Tee PVC 2"`** tepat di kepala pipa sumur bor:
 
@@ -44,7 +44,7 @@ Agar sistem otomatis kita berjalan tanpa mengganggu kebiasaan pekerja kebun yang
    - Pipa `2"` → **`Stop Kran Manual SK-A (2")` → Sambungan Cepat Selang Alkon**.
    - Ketika pekerja menyiram kebun luar zona uji memakai Alkon, **`SK-A` dibuka** dan **`SK-B` ditutup**.
 2. **Jalur 2 (Cabang Sistem Irigasi Presisi — Otomatis Kita):**
-   - Pipa `2"` → `Reducer 2"→1"` → **`Stop Kran Isolasi SK-B (1")` → `Check Valve CV (1")` → Pompa Listrik AC `220V (125 W)`**.
+   - Pipa `2"` → `Reducer 2"→1"` → **`Stop Kran Isolasi SK-B (1")` → `Check Valve CV (1")` → Pompa Semi-Jet Listrik AC `220V (250 W)` Non-Cast Iron** *(daya hisap maks `11 m`, total head maks `40 m`, pipa hisap tunggal `1"` langsung cocok ke cabang `Tee PVC 2"` tanpa jetting bawah tanah)*.
    - Ketika sistem otomatis kita beroperasi, **`SK-B` dibuka** dan **`SK-A` harus tertutup rapat** (sehingga Alkon tidak menghisap udara dari cabang sebelah). **`Check Valve CV`** menjaga air pancingan pompa listrik tidak turun kembali ke sumur bor dan mencegah aliran balik saat *bypass* bekerja.
    - **Pipa *Recirculation Bypass* (`BP`):** Karena sumur bor bersifat tertutup, pipa *bypass* berkeran manual `BP` menghubungkan sisi tekan (keluaran pompa) kembali ke sisi hisap **di hilir `CV`**. Bukaan `BP` diset satu kali saat komisioning agar saat `1` pohon menyala debit tetap terbaca nyaman **`1,5–2,0 L/menit`** oleh `YF-B1` dan saat bilas `VF` tetap **`>= 6,0 L/menit`**.
 

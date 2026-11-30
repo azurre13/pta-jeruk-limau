@@ -1,11 +1,11 @@
 # Daftar Alat, Bahan, & Rancangan Anggaran Biaya (RAB) `CD-3` (`Kebun Kecil` — `1 Zona = 4 Pohon Sampel`)
 
-**Tanggal Penyusunan:** 29 November 2026 *(Diperbarui: `ADS1115` Wajib di Paket A & Kalibrasi Hiperbolik `Duarte 2021`)*  
-**Status Dokumen:** Dokumen Kerja Hidup (*Living Working Note*) — **Basis Subbab `1.3` (Alat & Bahan) & Subbab `1.4` (RAB 2 Fase) pada `CD-3` (`tenggat 10 Des 2026`)**. Seluruh komponen diselaraskan 100% dengan arsitektur terbaru pada [skema_pipa_zona_4_pohon_teknis.png](skema_pipa_zona_4_pohon_teknis.png), [skematik_wiring_panel_ip65.png](skematik_wiring_panel_ip65.png), [layout_panel_ip65_dan_pcb.png](layout_panel_ip65_dan_pcb.png), dan [README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md](README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md).
+**Tanggal Penyusunan:** 30 November 2026 *(Diperbarui: Sumur Bor `12 m`, Air Jernih + Tetap Filter `120–150 mesh`, & Pompa Semi-Jet `250 W`)*  
+**Status Dokumen:** Dokumen Kerja Hidup (*Living Working Note*) — **Basis Subbab `1.3` (Alat & Bahan) & Subbab `1.4` (RAB 2 Fase) pada `CD-3` (`tenggat CLO3 10 Des 2026`)**. Seluruh komponen diselaraskan 100% dengan arsitektur terbaru pada [skema_pipa_zona_4_pohon_teknis.png](skema_pipa_zona_4_pohon_teknis.png), [skematik_wiring_panel_ip65.png](skematik_wiring_panel_ip65.png), [layout_panel_ip65_dan_pcb.png](layout_panel_ip65_dan_pcb.png), dan [README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md](README_ALTERNATIF_SOLUSI_DAN_SCORING_CD3.md).
 
 > [!NOTE]
 > **Keterbukaan Sumber Harga & Status Pengadaan:**  
-> Seluruh harga satuan pada dokumen ini merupakan **`[Estimasi Harga Pasar Daring Indonesia]`** (rentang wajar e-commerce/toko elektronik-pertanian per 2026, sudah memperhitungkan selisih varian mutu & ongkos kirim) — **bukan nota pembelian riil**. Sebelum belanja dan sebelum dikunci di `CD-3` / `RAB SemPro`, tim wajib memverifikasi spesifikasi **sumur bor baru** (kedalaman muka air, diameter paralon) dan melakukan survei harga/tautan toko aktual.
+> Seluruh harga satuan pada dokumen ini merupakan **`[Estimasi Harga Pasar Daring Indonesia]`** (rentang wajar e-commerce/toko elektronik-pertanian per 2026, sudah memperhitungkan selisih varian mutu & ongkos kirim) — **bukan nota pembelian riil**. Sumur bor baru sudah terkonfirmasi berkedalaman total pengeboran **`12 m`** (pipa PVC `2"`) dengan air **jernih** (`H_statis` desain `9,0 m`, tetap memakai ***disc filter* `120–150 mesh`** preventif pasir halus/kerak) sehingga pompa ditetapkan ke **Semi-Jet AC `250 W` Non-Cast Iron**. Sebelum belanja final, tim cukup memverifikasi muka air dinamis & tautan toko aktual.
 
 **Dokumen Terkait:**
 - Skema Pemipaan Teknis & 2 Jalur Sumur Bor: [skema_pipa_zona_4_pohon_teknis.png](skema_pipa_zona_4_pohon_teknis.png) ([SVG](skema_pipa_zona_4_pohon_teknis.svg))
@@ -23,10 +23,10 @@ Mengacu pada batasan `S-08` (`CAPEX purwarupa <= Rp5.000.000`), disediakan **2 k
 
 | Paket | Fokus Pilihan Komponen Kunci | Total Exact Blok 1–4 (+ Cadangan `5%`) | Posisi terhadap Pagu `S-08 (<= Rp5 jt)` |
 |---|---|---:|---|
-| **Paket A — Ekonomis Terukur** | `Cabang 2 Jalur Sumur Bor (SK-A/B + CV + BP)` + `Pompa AC 220V 125W` + `SSR-25DA` + `MCB/ELCB` + `ADS1115 16-bit` + `4× Solenoid 12V DC` (`+1 VF`) + `Router/MiFi 4G` + `8× Penetes Adjustable (2/pohon)` | **`Rp2.872.800 – Rp4.301.850`** *(tanpa cadangan: `Rp2.736.000 – Rp4.097.000`; tengah `~Rp3,59 jt`)* | **Lolos aman** (`57%–86%` dari pagu) |
-| **Paket B — Tahan Mampet Unggul** | `Cabang 2 Jalur Sumur Bor` + `Pompa AC 220V Non-Cast Iron` + `SSR-25DA` + **`5× Motorized Ball Valve Full-Bore 12V`** *(anti-macet partikel)* + `ADS1115 16-bit` + `Router/MiFi 4G` + `8× Penetes Adjustable (2/pohon)` | **`Rp3.502.800 – Rp4.984.350`** *(tanpa cadangan: `Rp3.336.000 – Rp4.747.000`)* | **Masih di bawah pagu** (`70%–99,7%` dari pagu; disarankan pilih rentang tengah `~Rp4,1–4,3 jt`) |
+| **Paket A — Ekonomis Terukur** | `Cabang 2 Jalur Sumur Bor 12 m (SK-A/B + CV + BP)` + **`Pompa Semi-Jet AC 220V 250W`** + `SSR-25DA` + `MCB/ELCB` + `ADS1115 16-bit` + `4× Solenoid 12V DC` (`+1 VF`) + `Router/MiFi 4G` + `8× Penetes Adjustable (2/pohon)` | **`Rp3.187.800 – Rp4.616.850`** *(tanpa cadangan: `Rp3.036.000 – Rp4.397.000`; tengah **`Rp3.902.325` / `~Rp3,90 jt`**)* | **Lolos aman** (`64%–92%` dari pagu) |
+| **Paket B — Tahan Mampet Unggul** | `Cabang 2 Jalur Sumur Bor 12 m` + **`Pompa Semi-Jet AC 220V 250W Non-Cast Iron`** + `SSR-25DA` + **`5× Motorized Ball Valve Full-Bore 12V`** *(anti-macet partikel)* + `ADS1115 16-bit` + `Router/MiFi 4G` + `8× Penetes Adjustable (2/pohon)` | **`Rp3.765.300 – Rp5.246.850`** *(tanpa cadangan: `Rp3.586.000 – Rp4.997.000`; tengah **`Rp4.506.075` / `~Rp4,51 jt`**)* | **Rentang bawah–tengah lolos** (`75%–90%` dari pagu; pilih rentang tengah `<= Rp4,5 jt`) |
 
-*(Catatan: Paket A cocok jika target belanja riil tim dijaga hemat di kisaran **`~Rp3,3–3,6 juta`**; Paket B memakai `5× Motorized Ball Valve Full-Bore` yang paling tahan partikel lumpur dengan selisih biaya katup `~Rp450–500 rb`.)*
+*(Catatan: Paket A cocok jika target belanja riil tim dijaga hemat di kisaran **`~Rp3,6–4,0 juta`**; Paket B memakai `5× Motorized Ball Valve Full-Bore` yang paling tahan partikel dengan selisih biaya katup `~Rp450–500 rb` dan perlu memilih varian harga bawah–tengah agar tetap `<= Rp5 jt`.)*
 
 ---
 
@@ -38,12 +38,12 @@ Seluruh item di bawah mengikuti arsitektur teraudit pada [skema_pipa_zona_4_poho
 
 | No | Nama Komponen & Spesifikasi Teknis | Fungsi di Sistem | Jml | Satuan | Est. Harga Satuan (Rp) | Est. Subtotal (Rp) |
 |---:|---|---|---:|---|---:|---:|
-| 1.1 | **Pompa Air Listrik PLN `AC 220V` (`125 W`, `Non-Cast Iron` — bodi *engineering polymer / stainless steel*)** *(Catatan: spesifikasi akhir menyesuaikan pengukuran kedalaman muka air sumur bor baru)* | Mendorong air sumur pada **Jalur 2** tanpa *voltage drop* kabel `20 m` & anti-serpihan karat (`Z-16`) | `1` | unit | `350.000 – 500.000` *(Paket A)*<br>`500.000 – 650.000` *(Paket B)* | `350.000 – 650.000` |
+| 1.1 | **Pompa Air Semi-Jet Listrik PLN `AC 220V` (`250 W`, daya hisap maks `11 m`, `H_max = 40 m`, `Non-Cast Iron` — bodi *engineering polymer / stainless steel*)** *(Disesuaikan dengan sumur bor `12 m`, `H_statis` desain `9,0 m`, pipa hisap `1"` cocok langsung ke cabang `Tee 2"`)* | Menghisap stabil dari sumur bor `12 m` pada **Jalur 2** tanpa *voltage drop* kabel `20 m` & anti-serpihan karat (`Z-16`) | `1` | unit | `650.000 – 800.000` *(Paket A)*<br>`750.000 – 900.000` *(Paket B)* | `650.000 – 900.000` |
 | 1.2 | **Set Cabang `2` Jalur Sumur Bor** (`Tee PVC 2"`, `1× Stop Kran PVC 2" SK-A` untuk **Jalur 1 Alkon**, `Reducer 2"→1"`, `1× Stop Kran PVC 1" SK-B` + `1× Check Valve Kuningan/PVC 1" CV` untuk **Jalur 2 Pompa Kita**) | Memungkinkan pompa bensin Alkon mitra tetap bekerja di Jalur 1 sementara sistem otomatis kita memakai Jalur 2 tanpa hisap angin/balik | `1` | set | `130.000 – 195.000` | `130.000 – 195.000` |
 | 1.3 | **Pipa Induk Utama (`PE HDPE 20 mm / PVC AW 1/2"` — panjang kebutuhan `~18–20 m`)** *(acuan ukur jalur siku sumur `16,20 m` + margin sambungan)* | Mengalirkan air bertekanan dari pompa Jalur 2 ke pintu `Zona Uji 1` (`1` jalur tunggal) | `20` | m | `5.000 – 7.500` | `100.000 – 150.000` |
 | 1.4 | **Kabel Daya Pompa AC (`NYYHY / NYMHY 2×1,5 mm²`)** + **Pipa Pelindung (*Conduit*) `20 mm`** (`20 m` ikut jalur pipa induk) | Menyalurkan kendali daya AC pompa dari `SSR-25DA` panel ke sumur *(nol kabel sensor ke sumur)* | `1` | paket | `140.000 – 210.000` | `140.000 – 210.000` |
 | 1.5 | **Aksesoris Sambungan Sumur–Hulu & Jalur *Recirculation Bypass* (`BP`)** (*Tee hulu, keran manual `BP` di hilir `CV` menuju hisap pompa, Socket drat, Elbow 90°, Watermur, Seal Tape, Lem PVC*) | Mengatur debit agar tetap `>= 1,0 L/mnt` per cabang (cegah pompa *overpressure*) & memudahkan servis lepas-pasang | `1` | set | `85.000 – 125.000` | `85.000 – 125.000` |
-| | **Subtotal Blok 1** | | | | | **`805.000 – 1.330.000`** *(A max `1.180.000`)* |
+| | **Subtotal Blok 1** | | | | | **`1.105.000 – 1.580.000`** *(A `1.105.000–1.480.000`)* |
 
 ---
 
@@ -99,16 +99,16 @@ Seluruh angka di bawah adalah penjumlahan **exact** dari rincian Blok 1–4 pada
 
 | Kelompok Blok | Paket A (Ekonomis) | Paket B (Anti-Mampet Unggul) |
 |---|---:|---:|
-| Blok 1 — Sumur Bor `2` Jalur (`SK-A/B + CV + BP`) & Pipa `~16,2 m` | `Rp805.000 – Rp1.180.000` | `Rp955.000 – Rp1.330.000` |
+| Blok 1 — Sumur Bor `12 m` `2` Jalur (`SK-A/B + CV + BP`, `Semi-Jet 250W`) & Pipa `~16,2 m` | `Rp1.105.000 – Rp1.480.000` | `Rp1.205.000 – Rp1.580.000` |
 | Blok 2 — Pintu Zona 1 (Filter, Flow, Tekanan, ESP32+PCB, `ADS1115`, Router 4G, SSR+Relay, MCB/ELCB) | `Rp1.250.000 – Rp1.850.000` | `Rp1.250.000 – Rp1.850.000` |
 | Blok 3 — Zona Uji 1 (`4` Pohon: `4` Katup, `8` Penetes `2/Pohon`, `4` Sensor) | `Rp582.000 – Rp912.000` | `Rp942.000 – Rp1.312.000` |
 | Blok 4 — `Auto End-Flush (VF)` & Port Ekspansi Modular | `Rp99.000 – Rp155.000` | `Rp189.000 – Rp255.000` |
-| **Subtotal Komponen Blok 1–4** | **`Rp2.736.000 – Rp4.097.000`** | **`Rp3.336.000 – Rp4.747.000`** |
-| *Cadangan Teknis `5%` (fitting/kabel/ongkir tak terduga)* | `Rp136.800 – Rp204.850` | `Rp166.800 – Rp237.350` |
-| **TOTAL CAPEX ALAT PURWARUPA (`FASE 1`)** | **`Rp2.872.800 – Rp4.301.850`** | **`Rp3.502.800 – Rp4.984.350`** |
-| **Batas Pagu Spesifikasi `S-08` (`CD-2`)** | **`<= Rp5.000.000` (AMAN)** | **`<= Rp5.000.000` (AMAN)** |
+| **Subtotal Komponen Blok 1–4** | **`Rp3.036.000 – Rp4.397.000`** | **`Rp3.586.000 – Rp4.997.000`** |
+| *Cadangan Teknis `5%` (fitting/kabel/ongkir tak terduga)* | `Rp151.800 – Rp219.850` | `Rp179.300 – Rp249.850` |
+| **TOTAL CAPEX ALAT PURWARUPA (`FASE 1`)** | **`Rp3.187.800 – Rp4.616.850`** | **`Rp3.765.300 – Rp5.246.850`** |
+| **Batas Pagu Spesifikasi `S-08` (`CD-2`)** | **`<= Rp5.000.000` (AMAN)** | **`<= Rp5.000.000` (AMAN di bawah–tengah)** |
 
-*(Catatan praktik pengadaan: jika seluruh komponen Paket A dibeli pada rentang harga tengah tanpa memilih opsi termahal di setiap baris, realisasi CAPEX purwarupa berada di kisaran **`Rp3.587.325` / `~Rp3,59 juta`**; untuk Paket B di kisaran **`Rp4.243.575` / `~Rp4,24 juta`**.)*
+*(Catatan praktik pengadaan: nilai tengah Paket A berada di **`Rp3.902.325` / `~Rp3,90 juta`**; untuk Paket B di **`Rp4.506.075` / `~Rp4,51 juta`**. Pada Paket B, batas atas dengan cadangan 5% mencapai `Rp5.246.850`, sehingga pengadaan Paket B wajib memilih rentang harga bawah–tengah agar tetap `<= Rp5.000.000`.)*
 
 ---
 
@@ -119,7 +119,7 @@ Sesuai format **Template `FTE-CD-3` (`Subbab 1.4`)**, anggaran fase pengujian di
 | No | Item Pengujian & Kalibrasi | Tujuan Pengujian / Standar `CD-2` & `CD-3` | Jml | Est. Biaya (Rp) |
 |---:|---|---|---:|---:|
 | T1 | **Paket Data / Kuota Kartu Perdana IoT 4G (`3–4 bulan` uji)** | Pengujian kestabilan MQTT, *remote tuning* Bojongsoang ↔ Subang, & QoS jaringan (`S-13` / KPI Anggota 3) | `3–4` bln | `120.000 – 200.000` |
-| T2 | **Kompensasi Token Listrik PLN Mitra Selama Uji (`~3–4 bulan`)** | Beban daya sangat kecil (`ESP32 + 4G + pompa ~125 W hanya nyala ~15–20 mnt/siklus`), alokasi ganti listrik ke pemilik lahan | `1` paket | `50.000 – 100.000` |
+| T2 | **Kompensasi Token Listrik PLN Mitra Selama Uji (`~3–4 bulan`)** | Beban daya tetap kecil (`ESP32 + 4G + pompa Semi-Jet ~250 W hanya nyala ~22,6 mnt/siklus`, `~Rp76 rb/tahun`), alokasi ganti listrik ke pemilik lahan | `1` paket | `50.000 – 100.000` |
 | T3 | **Gelas Ukur `1000 mL / 2000 mL` & Ember/Wadah Tera `15 L`** | Verifikasi akurasi *flow sensor* (`10–15 L ± 5%`, `S-01`) & uji keseragaman `2` penetes per pohon (`CU >= 85%`, `S-02`) | `1` set | `45.000 – 85.000` |
 | T4 | **Alat Kalibrasi Gravimetri Tanah Merah (`Timbangan Digital 0,1 g` + cawan aluminium/ziplock sampel)** | Membuat kurva kalibrasi non-linear lokal $y = 1/(a + b \cdot \overline{ADC})$ (`Duarte et al., 2021`; `Z-02`, `Z-11`) untuk tanah merah eks-empang `Kebun Kecil` | `1` set | `65.000 – 110.000` |
 | T5 | **Bahan Habis Pakai Uji & Pemasangan (`Seal tape`, *cable ties* tahan UV `2` pak, lem, silikon seal, timah solder)** | Kerapian proteksi luar ruang & antisipasi kebocoran sambungan saat uji lapangan | `1` paket | `60.000 – 100.000` |
@@ -137,7 +137,7 @@ Bagian ini menjawab pertanyaan dosen/mitra: **"Kalau uji 4 pohon sukses dan mau 
 
 - **Konsep Ekspansi Blok Seragam:** `~68–69` pohon sisanya dibagi menjadi **`5–6` zona blok** (`~10–14` pohon seukuran per zona). Setiap zona baru **hanya butuh `1` katup zona + `1` sensor perwakilan + pipa lateral PE `16 mm` + `2` penetes per pohon** *(sekitar `Rp650.000–Rp950.000` per zona blok)*.
 - **Estimasi Tambahan Ekspansi Penuh (`6` Blok Tambahan untuk `~72–73` Pohon):** `~Rp4.000.000 – Rp5.700.000` + `1` modul `PCF8574 I2C` (`~Rp20.000`).
-- **Estimasi Total Biaya Sistem Penuh `72–73` Pohon (`Purwarupa Zona 1 + Ekspansi 6 Blok`):** **`±Rp6,2 juta – Rp9,5 juta`** — masih sangat jauh di bawah pagu skala penuh `S-08 <= Rp18.000.000`.
+- **Estimasi Total Biaya Sistem Penuh `72–73` Pohon (`Purwarupa Zona 1 Rp3,90 jt + Ekspansi 6 Blok`):** **`±Rp8,88 juta`** *(rentang `~Rp6,5–9,8 juta`)* — masih sangat jauh di bawah pagu skala penuh `S-08 <= Rp18.000.000`.
 - **Perbandingan dengan Biaya Eksisting `Kebun Kecil` (`[Keterangan Mitra/Tim]` + `[Hasil Perhitungan]`):**
   - Biaya penyiraman manual berjalan saat ini: **`2 pekerja × Rp100.000 = Rp200.000 / kegiatan`** tiap **`3–4 hari`** jika tidak hujan *(atau skenario hitungan tanpa hujan `~Rp18,2–24,3 juta/tahun`, belum termasuk bensin Pertalite & servis pompa `Alkon`)*.
-  - Artinya, bahkan jika mitra langsung menerapkan versi penuh `72–73` pohon (`~Rp6,2–9,5 juta`), sistem berpotensi **balik modal dalam waktu sekitar `4–6 bulan` pada musim kemarau / `~5–8 bulan` rata-rata tahunan** *(angka balik modal riil akan disesuaikan dengan jumlah hari hujan setempat di Subang pada perhitungan `CD-3`)*.
+  - Artinya, bahkan jika mitra langsung menerapkan versi penuh `72–73` pohon (`~Rp8,88 juta`), sistem berpotensi **balik modal dalam waktu sekitar `7,4 bulan`** *(perhitungan simulasi `240 hari kering/tahun` dengan OPEX `Rp967.381/tahun`)*.

@@ -198,7 +198,7 @@
 <text x="1247.0" y="221.86" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">Load AC: Seri Fasa L 220V</text>
 <text x="1247.0" y="235.36" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">(Bebas Percikan/Reset ESP32)</text>
 <rect x="1396" y="146" width="228" height="118" rx="2" fill="#FFFFFF" stroke="#111111" stroke-width="1.5" />
-<text x="1510.0" y="188.18" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#111111" text-anchor="middle">Pompa Sumur AC 220V (125W)</text>
+<text x="1510.0" y="188.18" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#111111" text-anchor="middle">Pompa Semi-Jet AC 220V (250W)</text>
 <text x="1510.0" y="201.68" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">Non-Cast Iron · Jalur 2</text>
 <text x="1510.0" y="215.18" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">Kabel NYYHY 2×1,5 + Ground</text>
 <text x="1510.0" y="228.68" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">(Conduit 20 mm ke Sumur Bor)</text>

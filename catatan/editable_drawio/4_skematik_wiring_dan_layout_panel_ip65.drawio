@@ -98,9 +98,9 @@ Buffer Store-and-Forward Log Offline" style="rounded=1;arcSize=6;whiteSpace=wrap
         <mxCell id="n60" value="SSR-25DA Zero-Crossing
 Isolasi Optik AC 220V
 In: GPIO 26 / GND" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#f3f4f6;strokeColor=#111111;strokeWidth=1.5;fontColor=#111111;fontSize=11;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1140" y="144" width="206" height="114" as="geometry"/></mxCell>
-        <mxCell id="n61" value="Pompa Sumur AC 220V (125W)
+        <mxCell id="n61" value="Pompa Semi-Jet AC 220V (250W)
 Non-Cast Iron · Jalur 2
-(Conduit 20 mm ke Sumur)" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.5;fontColor=#111111;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1394" y="144" width="228" height="114" as="geometry"/></mxCell>
+(Conduit 20 mm ke Sumur 12 m)" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.5;fontColor=#111111;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1394" y="144" width="228" height="114" as="geometry"/></mxCell>
         <mxCell id="n62" value="MODUL RELAY 6-CH
 Optocoupler (VCC 5V)
 COM = Rel 12V SELV

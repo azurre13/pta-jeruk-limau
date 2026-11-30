@@ -773,7 +773,7 @@
     (in_bom yes) (on_board yes) (dnp no)
     (uuid "20261126-0000-4000-8000-000000000212")
     (property "Reference" "J7" (at 386.08 41.91 0) (effects (font (size 1.15 1.15))))
-    (property "Value" "Pompa_AC_220V_125W" (at 386.08 64.77 0) (effects (font (size 1.15 1.15))))
+    (property "Value" "Pompa_SemiJet_AC_220V_250W" (at 386.08 64.77 0) (effects (font (size 1.15 1.15))))
     (property "Footprint" "" (at 386.08 53.34 0) (effects (font (size 1.15 1.15)) hide))
     (property "Datasheet" "" (at 386.08 53.34 0) (effects (font (size 1.15 1.15)) hide))
     (instances (project "panel_irigasi_kebun_kecil" (path "/20261126-0000-4000-8000-000000000001" (reference "J7") (unit 1))))

@@ -31,8 +31,8 @@
 <circle cx="88" cy="254" r="14" fill="#E5E7EB" stroke="#111111" stroke-width="1.4" />
 <circle cx="88" cy="254" r="5" fill="#111111" />
 <text x="88" y="294" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#111111" text-anchor="middle">SUMUR BOR</text>
-<text x="88" y="308" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="400" fill="#444444" text-anchor="middle">(Pipa PVC ~2&quot;)</text>
-<text x="88" y="321" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="400" fill="#555555" text-anchor="middle">(Toren tdk dipakai)</text>
+<text x="88" y="308" font-family="Arial, Helvetica, sans-serif" font-size="9.0" font-weight="400" fill="#444444" text-anchor="middle">(PVC 2&quot; · Bor 12m)</text>
+<text x="88" y="321" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="400" fill="#555555" text-anchor="middle">(Air jernih · Non-toren)</text>
 <path d="M 112 254 L 144 254" fill="none" stroke="#111111" stroke-width="4.8" stroke-linejoin="miter" />
 <path d="M 112 254 L 144 254" fill="none" stroke="#FFFFFF" stroke-width="2.0" stroke-linejoin="miter" />
 <circle cx="144" cy="254" r="4.5" fill="#111111" />
@@ -56,8 +56,8 @@
 <rect x="157" y="323" width="26" height="18" rx="2" fill="#111111" />
 <text x="170.0" y="336" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">CV</text>
 <rect x="208" y="330" width="112" height="64" rx="2" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
-<text x="264.0" y="352.36" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="700" fill="#111111" text-anchor="middle">Pompa AC 220V</text>
-<text x="264.0" y="365.36" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">(125W Non-Cast Iron)</text>
+<text x="264.0" y="352.36" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="700" fill="#111111" text-anchor="middle">Pompa Semi-Jet 220V</text>
+<text x="264.0" y="365.36" font-family="Arial, Helvetica, sans-serif" font-size="9.3" font-weight="400" fill="#111111" text-anchor="middle">(250W Non-Cast Iron)</text>
 <text x="264.0" y="378.36" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">Jalur 2 · Sistem Kita</text>
 <circle cx="328" cy="362" r="4" fill="#111111" />
 <polyline points="328,362 328,292 199,292 199,360" fill="none" stroke="#444444" stroke-width="2.0" marker-end="url(#arr-g)" />
@@ -69,7 +69,7 @@
 <text x="183.0" y="589.075" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#111111" text-anchor="middle">Catatan Sumur Bor &amp; Pompa:</text>
 <text x="183.0" y="603.575" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">• Sumur bor 2 jalur (SK-A Alkon, SK-B kita)</text>
 <text x="183.0" y="618.075" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">• Check Valve (CV) cegah hisapan balik</text>
-<text x="183.0" y="632.575" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">• Kedalaman &amp; tipe pompa menyesuaikan ukur</text>
+<text x="183.0" y="632.575" font-family="Arial, Helvetica, sans-serif" font-size="9.3" font-weight="400" fill="#111111" text-anchor="middle">• Bor 12 m · Air jernih + Filter · Semi-Jet 250W</text>
 <text x="183.0" y="647.075" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">• Bypass (BP) jaga debit &gt; 1,0 L/mnt</text>
 <text x="183.0" y="661.575" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="400" fill="#111111" text-anchor="middle">• Jarak siku ke P2: 16,20 m (miring 12,27 m)</text>
 <path d="M 320 362 L 448 362" fill="none" stroke="#111111" stroke-width="4.8" stroke-linejoin="miter" />

@@ -74,10 +74,10 @@ Ch-5: Katup Bilas VF
         <mxCell id="n47" value="GPIO26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#111111;strokeWidth=1.5;fontSize=10;fontColor=#111111;exitX=1.0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="n33" target="n45"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
         <mxCell id="n48" value="GPIO 13,14,25,32,33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#111111;strokeWidth=1.5;fontSize=10;fontColor=#111111;exitX=1.0;exitY=0.6;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="n33" target="n46"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
         <mxCell id="n49" value="12V SELV" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#111111;strokeWidth=1.5;fontSize=10;fontColor=#111111;dashed=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.2;entryY=0.0;entryDx=0;entryDy=0;" edge="1" parent="1" source="n18" target="n46"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="260" y="236"/><mxPoint x="890" y="236"/></Array></mxGeometry></mxCell>
-        <mxCell id="n50" value="Sumur Bor Baru
-2 Jalur (SK-A Alkon,
-SK-B+CV Kita)" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.5;fontColor=#111111;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1070" y="286" width="150" height="62" as="geometry"/></mxCell>
-        <mxCell id="n51" value="Pompa Sumur AC 220V (125W)
+        <mxCell id="n50" value="Sumur Bor 12 m
+2 Jalur (Air Jernih,
+SK-A Alkon, SK-B Kita)" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.5;fontColor=#111111;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1070" y="286" width="150" height="62" as="geometry"/></mxCell>
+        <mxCell id="n51" value="Pompa Semi-Jet AC 220V (250W)
 Non-Cast Iron + Bypass Sumur (BP)" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.5;fontColor=#111111;fontSize=11;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1276" y="286" width="230" height="62" as="geometry"/></mxCell>
         <mxCell id="n52" value="Disc Filter 120–150 Mesh
 (Lapis 1 Anti-Mampet)" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.5;fontColor=#111111;fontSize=11;" vertex="1" parent="1"><mxGeometry x="1276" y="372" width="230" height="52" as="geometry"/></mxCell>
