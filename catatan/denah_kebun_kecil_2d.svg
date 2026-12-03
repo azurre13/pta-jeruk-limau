@@ -152,18 +152,18 @@
   <text x="250.7" y="475.2" text-anchor="middle" class="lbl-sm" fill="#1e40af">(Jalur Siku: 16,2 m)</text>
   <line x1="195.0" y1="172.0" x2="583.4" y2="194.1" stroke="#1d4ed8" stroke-width="1.5"/>
   <rect x="315.2" y="160.0" width="148" height="20" rx="3" fill="#eff6ff" stroke="#93c5fd"/>
-  <text x="389.2" y="174.0" text-anchor="middle" class="dim">Lebar Atas: ~18.7 m</text>
+  <text x="389.2" y="174.0" text-anchor="middle" class="dim">Lebar Atas: ~18,7 m</text>
   <line x1="168.2" y1="826.5" x2="581.8" y2="826.5" stroke="#1d4ed8" stroke-width="1.5"/>
   <rect x="297.0" y="816.5" width="156" height="20" rx="3" fill="#eff6ff" stroke="#93c5fd"/>
-  <text x="375.0" y="830.5" text-anchor="middle" class="dim">Lebar Bawah: ~19.9 m</text>
+  <text x="375.0" y="830.5" text-anchor="middle" class="dim">Lebar Bawah: ~19,9 m</text>
   <line x1="90.2" y1="250.0" x2="90.2" y2="764.7" stroke="#1d4ed8" stroke-width="1.5"/>
   <rect x="38.2" y="489.4" width="104" height="34" rx="4" fill="#eff6ff" stroke="#93c5fd"/>
   <text x="90.2" y="504.4" text-anchor="middle" class="dim">Panjang Kiri</text>
-  <text x="90.2" y="518.4" text-anchor="middle" class="dim">~24.8 m</text>
+  <text x="90.2" y="518.4" text-anchor="middle" class="dim">~24,8 m</text>
   <line x1="821.4" y1="272.1" x2="821.4" y2="780.5" stroke="#1d4ed8" stroke-width="1.5"/>
   <rect x="767.4" y="508.3" width="110" height="34" rx="4" fill="#eff6ff" stroke="#93c5fd"/>
   <text x="822.4" y="523.3" text-anchor="middle" class="dim">Panjang Kanan</text>
-  <text x="822.4" y="537.3" text-anchor="middle" class="dim">~24.4 m</text>
+  <text x="822.4" y="537.3" text-anchor="middle" class="dim">~24,4 m</text>
   <g transform="translate(835, 228)">
     <circle cx="0" cy="0" r="38" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
     <line x1="0" y1="-14" x2="0" y2="14" stroke="#0f172a" stroke-width="2" marker-end="url(#arrowDark)"/>
@@ -192,17 +192,17 @@
   <text x="1271.6" y="238.0" text-anchor="middle" class="dim">P3 – P4 = 290 cm</text>
   <rect x="1391.7" y="325.0" width="122.8" height="20" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
   <text x="1453.1" y="339.0" text-anchor="middle" class="dim">P4 – P1 = 230 cm</text>
-  <text x="1259.9" y="344.9" text-anchor="middle" style="font-family:Segoe UI,Arial;font-size:10.5px;fill:#64748b;">Diagonal P2–P4 ≈ 4.05 m</text>
+  <text x="1259.9" y="344.9" text-anchor="middle" style="font-family:Segoe UI,Arial;font-size:10.5px;fill:#64748b;">Diagonal P2–P4 ≈ 4,05 m</text>
   <circle cx="1023.0" cy="481.0" r="9" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="1023.0" y="502.0" text-anchor="middle" class="lbl-sm" fill="#b91c1c">Baju Merah</text>
-  <text x="1023.0" y="515.0" text-anchor="middle" class="lbl-sm" fill="#b91c1c">(Acuan Sumur)</text>
+  <text x="1023.0" y="502.0" text-anchor="middle" class="lbl-sm" fill="#b91c1c">Titik Acuan</text>
+  <text x="1023.0" y="515.0" text-anchor="middle" class="lbl-sm" fill="#b91c1c">(Ukur ke Sumur)</text>
   <line x1="1032.0" y1="477.0" x2="1103.0" y2="470.0" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,2"/>
   <circle cx="1387.3" cy="435.1" r="19" fill="#f59e0b" fill-opacity="0.28" stroke="#f59e0b" stroke-width="2.5"/>
   <circle cx="1387.3" cy="435.1" r="13" fill="#f59e0b" stroke="#0f172a" stroke-width="1.5"/>
   <text x="1387.3" y="439.6" text-anchor="middle" style="font-family:Segoe UI,Arial;font-size:12px;font-weight:700;fill:#ffffff;">1</text>
   <rect x="1360.3" y="465.1" width="166" height="34" rx="5" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2"/>
   <text x="1443.3" y="479.1" text-anchor="middle" class="lbl-bold">Pohon 1 (46 cm)</text>
-  <text x="1443.3" y="493.1" text-anchor="middle" class="lbl-sm">Cacat / tidak berbuah</text>
+  <text x="1443.3" y="493.1" text-anchor="middle" class="lbl-sm">Kerdil / belum berbuah</text>
   <circle cx="1125.0" cy="465.0" r="30" fill="#ef4444" fill-opacity="0.28" stroke="#ef4444" stroke-width="2.5"/>
   <circle cx="1125.0" cy="465.0" r="13" fill="#ef4444" stroke="#0f172a" stroke-width="1.5"/>
   <text x="1125.0" y="469.5" text-anchor="middle" style="font-family:Segoe UI,Arial;font-size:12px;font-weight:700;fill:#ffffff;">2</text>
@@ -226,35 +226,35 @@
   <text x="950" y="601" class="lbl-sm">• Posisi relatif mengacu tepat pada foto drone nadir (-90°) dan pengukuran meteran lapangan.</text>
   <rect x="946" y="668" width="614" height="28" rx="4" fill="#0f172a"/>
   <text x="956" y="686" class="tbl-hdr">Sampel</text>
-  <text x="1034" y="686" class="tbl-hdr">Tinggi (16 Bln)</text>
-  <text x="1142" y="686" class="tbl-hdr">Kondisi Buah</text>
-  <text x="1287" y="686" class="tbl-hdr">Jarak Antar-Pohon &amp; Catatan</text>
+  <text x="1030" y="686" class="tbl-hdr">Tinggi (16 Bln)</text>
+  <text x="1138" y="686" class="tbl-hdr">Kondisi Buah</text>
+  <text x="1290" y="686" class="tbl-hdr">Jarak Antarpohon &amp; Catatan</text>
   <rect x="946" y="696" width="614" height="28" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.8"/>
   <text x="956" y="714" class="tbl-txt">Sampel 1</text>
-  <text x="1034" y="714" class="tbl-txt">46 cm</text>
-  <text x="1142" y="714" class="tbl-txt">Cacat, tdk berbuah</text>
-  <text x="1287" y="714" class="tbl-txt">P1 -&gt; P2 = 300 cm (tumbuh paling lambat / kerdil)</text>
+  <text x="1030" y="714" class="tbl-txt">46 cm</text>
+  <text x="1138" y="714" class="tbl-txt">Kerdil, belum berbuah</text>
+  <text x="1290" y="714" class="tbl-txt">P1 -&gt; P2 = 300 cm (tumbuh paling lambat / kerdil)</text>
   <rect x="946" y="724" width="614" height="28" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
   <text x="956" y="742" class="tbl-txt">Sampel 2</text>
-  <text x="1034" y="742" class="tbl-txt">100 cm</text>
-  <text x="1142" y="742" class="tbl-txt">Banyak buah (bagus)</text>
-  <text x="1287" y="742" class="tbl-txt">P2 -&gt; P3 = 210 cm (buah msh kecil; acuan ke sumur)</text>
+  <text x="1030" y="742" class="tbl-txt">100 cm</text>
+  <text x="1138" y="742" class="tbl-txt">Banyak buah (kecil)</text>
+  <text x="1290" y="742" class="tbl-txt">P2 -&gt; P3 = 210 cm (buah masih kecil; acuan sumur)</text>
   <rect x="946" y="752" width="614" height="28" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.8"/>
   <text x="956" y="770" class="tbl-txt">Sampel 3</text>
-  <text x="1034" y="770" class="tbl-txt">250 cm</text>
-  <text x="1142" y="770" class="tbl-txt">Lebat (sdh dipanen)</text>
-  <text x="1287" y="770" class="tbl-txt">P3 -&gt; P4 = 290 cm (tertinggi; 5,43x Sampel 1)</text>
+  <text x="1030" y="770" class="tbl-txt">250 cm</text>
+  <text x="1138" y="770" class="tbl-txt">Lebat (sudah dipanen)</text>
+  <text x="1290" y="770" class="tbl-txt">P3 -&gt; P4 = 290 cm (tertinggi; 5,43× Sampel 1)</text>
   <rect x="946" y="780" width="614" height="28" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
   <text x="956" y="798" class="tbl-txt">Sampel 4</text>
-  <text x="1034" y="798" class="tbl-txt">210 cm</text>
-  <text x="1142" y="798" class="tbl-txt">Berbuah (sdh dipanen)</text>
-  <text x="1287" y="798" class="tbl-txt">P4 -&gt; P1 = 230 cm (kanan depan P2; tajuk besar)</text>
+  <text x="1030" y="798" class="tbl-txt">210 cm</text>
+  <text x="1138" y="798" class="tbl-txt">Berbuah (sudah dipanen)</text>
+  <text x="1290" y="798" class="tbl-txt">P4 -&gt; P1 = 230 cm (kanan depan P2; tajuk besar)</text>
   <rect x="946" y="818" width="614" height="170" rx="6" fill="#fff7ed" stroke="#fdba74" stroke-width="1.2"/>
   <text x="958" y="840" class="lbl-bold" fill="#9a3412">Masalah Baru, Operasional, &amp; Visi Riset (1 Zona = 4 Pohon):</text>
-  <text x="960" y="861" class="lbl-sm" fill="#7c2d12">1. Disparitas Umur 16 Bln: P3 (250 cm) vs P1 (46 cm, cacat) berbeda 5,43x meski seumur &amp;</text>
-  <text x="960" y="881" class="lbl-sm" fill="#7c2d12">   diuruk tanah merah di eks-empang/sampah; P2 banyak buah kecil, P3 &amp; P4 sudah dipanen.</text>
-  <text x="960" y="901" class="lbl-sm" fill="#7c2d12">2. Sumur &amp; Biaya Berjalan: P2 ke sumur 12,27 m miring (16,2 m siku); toren tdk dipakai. Sumur</text>
-  <text x="960" y="921" class="lbl-sm" fill="#7c2d12">   masih Alkon bensin + 2 pekerja Rp100 rb/orang tiap 3–4 hari (tanpa hujan); listrik PLN ada.</text>
+  <text x="960" y="861" class="lbl-sm" fill="#7c2d12">1. Disparitas Umur 16 Bulan: P3 (250 cm) vs P1 (46 cm, kerdil) berbeda 5,43× meski seumur &amp;</text>
+  <text x="960" y="881" class="lbl-sm" fill="#7c2d12">   ditanam di tanah merah bekas empang/urugan; P2 buah kecil, P3 &amp; P4 sudah dipanen.</text>
+  <text x="960" y="901" class="lbl-sm" fill="#7c2d12">2. Sumur &amp; Biaya Berjalan: P2 ke sumur 12,27 m miring (16,2 m siku); toren tidak dipakai.</text>
+  <text x="960" y="921" class="lbl-sm" fill="#7c2d12">   Sumur masih memakai Alkon bensin + 2 pekerja Rp100 ribu/orang tiap 3–4 hari; PLN ada.</text>
   <text x="960" y="941" class="lbl-sm" fill="#7c2d12">3. Visi Mitra: Tidak hanya dosis irigasi 10–15 L/pohon, melainkan memaksimalkan pertumbuhan</text>
-  <text x="960" y="961" class="lbl-sm" fill="#7c2d12">   &amp; hasil buah (target dewasa &gt; 2,5 thn: 10–15 kg/pohon berbuah) sebagai kebun acuan.</text>
+  <text x="960" y="961" class="lbl-sm" fill="#7c2d12">   &amp; hasil buah (target dewasa &gt; 2,5 tahun: 10–15 kg/pohon) sebagai kebun acuan.</text>
 </svg>
